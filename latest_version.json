@@ -2,20 +2,25 @@
   "channels": [
     {
       "name": "release",
-      "latestVersionName": "v2.0.31",
-      "latestVersionCode": 1069,
+      "latestVersionName": "v2.0.32",
+      "latestVersionCode": 1070,
       "minAPI": 24,
-      "url": "https://github.com/inyfinn/InyfiTV/releases/download/v2.0.31/InyfiTV.apk"
+      "url": "https://github.com/inyfinn/InyfiTV/releases/download/v2.0.32/InyfiTV.apk"
     },
     {
       "name": "beta",
-      "latestVersionName": "v2.0.31",
-      "latestVersionCode": 1069,
+      "latestVersionName": "v2.0.32",
+      "latestVersionCode": 1070,
       "minAPI": 24,
-      "url": "https://github.com/inyfinn/InyfiTV/releases/download/v2.0.31/InyfiTV.apk"
+      "url": "https://github.com/inyfinn/InyfiTV/releases/download/v2.0.32/InyfiTV.apk"
     }
   ],
   "changelog": [
+    {
+      "versionCode": 1070,
+      "versionName": "v2.0.32",
+      "changes": "* Klawisz Play na pilocie po Wstecz wraca do schowanego filmu w odtwarzaczu InyfiTV (strona sama odmawiała)\n* Diagnostyka: czy Play do strony został odrzucony"
+    },
     {
       "versionCode": 1069,
       "versionName": "v2.0.31",
