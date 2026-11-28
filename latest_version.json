@@ -2,20 +2,25 @@
   "channels": [
     {
       "name": "release",
-      "latestVersionName": "v2.0.32",
-      "latestVersionCode": 1070,
+      "latestVersionName": "v2.0.33",
+      "latestVersionCode": 1071,
       "minAPI": 24,
-      "url": "https://github.com/inyfinn/InyfiTV/releases/download/v2.0.32/InyfiTV.apk"
+      "url": "https://github.com/inyfinn/InyfiTV/releases/download/v2.0.33/InyfiTV.apk"
     },
     {
       "name": "beta",
-      "latestVersionName": "v2.0.32",
-      "latestVersionCode": 1070,
+      "latestVersionName": "v2.0.33",
+      "latestVersionCode": 1071,
       "minAPI": 24,
-      "url": "https://github.com/inyfinn/InyfiTV/releases/download/v2.0.32/InyfiTV.apk"
+      "url": "https://github.com/inyfinn/InyfiTV/releases/download/v2.0.33/InyfiTV.apk"
     }
   ],
   "changelog": [
+    {
+      "versionCode": 1071,
+      "versionName": "v2.0.33",
+      "changes": "* Nauka openingu i endingu zapisuje się pod właściwym odcinkiem (wcześniej po końcu filmu jako „?”, kolejne odcinki nadpisywały się)\n* Klawisz Play po Wstecz przywraca schowany film tylko tam, gdzie strona gra w odtwarzaczu InyfiTV"
+    },
     {
       "versionCode": 1070,
       "versionName": "v2.0.32",
