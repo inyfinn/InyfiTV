@@ -2,20 +2,25 @@
   "channels": [
     {
       "name": "release",
-      "latestVersionName": "v2.0.30",
-      "latestVersionCode": 1068,
+      "latestVersionName": "v2.0.31",
+      "latestVersionCode": 1069,
       "minAPI": 24,
-      "url": "https://github.com/inyfinn/InyfiTV/releases/download/v2.0.30/InyfiTV.apk"
+      "url": "https://github.com/inyfinn/InyfiTV/releases/download/v2.0.31/InyfiTV.apk"
     },
     {
       "name": "beta",
-      "latestVersionName": "v2.0.30",
-      "latestVersionCode": 1068,
+      "latestVersionName": "v2.0.31",
+      "latestVersionCode": 1069,
       "minAPI": 24,
-      "url": "https://github.com/inyfinn/InyfiTV/releases/download/v2.0.30/InyfiTV.apk"
+      "url": "https://github.com/inyfinn/InyfiTV/releases/download/v2.0.31/InyfiTV.apk"
     }
   ],
   "changelog": [
+    {
+      "versionCode": 1069,
+      "versionName": "v2.0.31",
+      "changes": "* Nowy wygląd „Kino” na telewizorze: ekran startowy, Ustawienia, panel wideo i okna w jednym stylu, wyraźniejsze zaznaczenie\n* Ending pomija się także ze znacznika postawionego w starszej wersji (od drugiego obejrzanego odcinka); dokładniejsze rozpoznawanie openingu i endingu\n* Start filmu z karty ekranu startowego: czarny ekran z „Ładuję film… ok. N s” zamiast przeładowującej się strony\n* Ustawienia › Aktualizacje › „Wersje”: lista wydań z ich zmianami"
+    },
     {
       "versionCode": 1068,
       "versionName": "v2.0.30",
