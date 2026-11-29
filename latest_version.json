@@ -2,20 +2,25 @@
   "channels": [
     {
       "name": "release",
-      "latestVersionName": "v2.0.38",
-      "latestVersionCode": 1076,
+      "latestVersionName": "v2.0.39",
+      "latestVersionCode": 1077,
       "minAPI": 24,
-      "url": "https://github.com/inyfinn/InyfiTV/releases/download/v2.0.38/InyfiTV.apk"
+      "url": "https://github.com/inyfinn/InyfiTV/releases/download/v2.0.39/InyfiTV.apk"
     },
     {
       "name": "beta",
-      "latestVersionName": "v2.0.38",
-      "latestVersionCode": 1076,
+      "latestVersionName": "v2.0.39",
+      "latestVersionCode": 1077,
       "minAPI": 24,
-      "url": "https://github.com/inyfinn/InyfiTV/releases/download/v2.0.38/InyfiTV.apk"
+      "url": "https://github.com/inyfinn/InyfiTV/releases/download/v2.0.39/InyfiTV.apk"
     }
   ],
   "changelog": [
+    {
+      "versionCode": 1077,
+      "versionName": "v2.0.39",
+      "changes": "* Telefon: na ekranie telewizora „Teraz na TV: seria · odcinek” i „Pobierz odciski” — zapis w Pobranych i od razu „Udostępnij”; osobno „Diagnostyka” jako plik .txt\n* TV: w odtwarzaczu Diagnostyka › „Prześlij odciski i diagnostykę na telefon” (na telefonie otwórz ⋮ › Połączenie z telewizorem i pobierz)\n* „Połączenie z telewizorem” przy kilku urządzeniach nie wisi już na „Sprawdzam telewizor…”: przy błędzie sieci pokazuje komunikat i „Spróbuj ponownie”\n* Menu ⋮ na telefonie: „Prześlij tę stronę na telewizor”\n* Tabliczka „Zaloguj telefonem” mała w prawym dolnym rogu; ikona strony widoczna na zaznaczonym wierszu Historii"
+    },
     {
       "versionCode": 1076,
       "versionName": "v2.0.38",
