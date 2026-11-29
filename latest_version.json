@@ -2,20 +2,25 @@
   "channels": [
     {
       "name": "release",
-      "latestVersionName": "v2.0.39",
-      "latestVersionCode": 1077,
+      "latestVersionName": "v2.0.40",
+      "latestVersionCode": 1078,
       "minAPI": 24,
-      "url": "https://github.com/inyfinn/InyfiTV/releases/download/v2.0.39/InyfiTV.apk"
+      "url": "https://github.com/inyfinn/InyfiTV/releases/download/v2.0.40/InyfiTV.apk"
     },
     {
       "name": "beta",
-      "latestVersionName": "v2.0.39",
-      "latestVersionCode": 1077,
+      "latestVersionName": "v2.0.40",
+      "latestVersionCode": 1078,
       "minAPI": 24,
-      "url": "https://github.com/inyfinn/InyfiTV/releases/download/v2.0.39/InyfiTV.apk"
+      "url": "https://github.com/inyfinn/InyfiTV/releases/download/v2.0.40/InyfiTV.apk"
     }
   ],
   "changelog": [
+    {
+      "versionCode": 1078,
+      "versionName": "v2.0.40",
+      "changes": "* Pomijanie: analiza w tle czyta cały odcinek (najpierw początek i koniec, potem środek); każdy fragment porównywany z openingiem i endingiem, więc opening w 10. minucie albo ending w 15. zostanie znaleziony\n* Nauka bez znaczników (z dwóch odcinków) porównuje całe odcinki, nie tylko pierwsze 5 i ostatnie 4 minuty"
+    },
     {
       "versionCode": 1077,
       "versionName": "v2.0.39",
