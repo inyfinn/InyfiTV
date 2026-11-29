@@ -2,20 +2,25 @@
   "channels": [
     {
       "name": "release",
-      "latestVersionName": "v2.0.43",
-      "latestVersionCode": 1081,
+      "latestVersionName": "v2.0.44",
+      "latestVersionCode": 1082,
       "minAPI": 24,
-      "url": "https://github.com/inyfinn/InyfiTV/releases/download/v2.0.43/InyfiTV.apk"
+      "url": "https://github.com/inyfinn/InyfiTV/releases/download/v2.0.44/InyfiTV.apk"
     },
     {
       "name": "beta",
-      "latestVersionName": "v2.0.43",
-      "latestVersionCode": 1081,
+      "latestVersionName": "v2.0.44",
+      "latestVersionCode": 1082,
       "minAPI": 24,
-      "url": "https://github.com/inyfinn/InyfiTV/releases/download/v2.0.43/InyfiTV.apk"
+      "url": "https://github.com/inyfinn/InyfiTV/releases/download/v2.0.44/InyfiTV.apk"
     }
   ],
   "changelog": [
+    {
+      "versionCode": 1082,
+      "versionName": "v2.0.44",
+      "changes": "* Pomijanie: dźwięk porównywany w 4 przesunięciach siatki odcisku — ten sam opening/ending rozpoznawany niezależnie od tego, w którym miejscu zaczęło się czytanie (wcześniej losowe przesunięcie zjadało do 16% zgodności). Działa też, gdy opening jest w innej sekundzie niż w odcinku ze znacznikiem\n* Diagnostyka: przy znalezionym dźwięku „faza N/4”\n* Pobrane: przełącznik „Ten telefon / Ten telewizor / <sparowane urządzenie>” — lista plików innego urządzenia i „Pobierz tutaj” z postępem, w obie strony (telefon widzi Pobrane TV, TV widzi Pobrane telefonu, gdy InyfiTV jest na telefonie otwarte)\n* Pobrane innego urządzenia bez limitu liczby plików\n* Połączenie z telewizorem: gdy router da TV nowy adres, telefon sam go znajduje na każdym ekranie (połączenie, wysyłanie sesji, logowanie), nie tylko w klawiaturze; „Spróbuj ponownie” szuka od razu\n* Gdy TV jest w sieci, a InyfiTV na nim zamknięte: „Telewizor jest w sieci, ale InyfiTV na nim nie jest otwarte. Otwórz InyfiTV na telewizorze.” zamiast „nie odpowiada”\n* Drugie urządzenie pod starym adresem TV (np. projektor) nie usuwa już telewizora z listy; zapasowy port TV nie zapisuje się na stałe"
+    },
     {
       "versionCode": 1081,
       "versionName": "v2.0.43",
