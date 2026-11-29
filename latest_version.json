@@ -2,20 +2,25 @@
   "channels": [
     {
       "name": "release",
-      "latestVersionName": "v2.0.40",
-      "latestVersionCode": 1078,
+      "latestVersionName": "v2.0.41",
+      "latestVersionCode": 1079,
       "minAPI": 24,
-      "url": "https://github.com/inyfinn/InyfiTV/releases/download/v2.0.40/InyfiTV.apk"
+      "url": "https://github.com/inyfinn/InyfiTV/releases/download/v2.0.41/InyfiTV.apk"
     },
     {
       "name": "beta",
-      "latestVersionName": "v2.0.40",
-      "latestVersionCode": 1078,
+      "latestVersionName": "v2.0.41",
+      "latestVersionCode": 1079,
       "minAPI": 24,
-      "url": "https://github.com/inyfinn/InyfiTV/releases/download/v2.0.40/InyfiTV.apk"
+      "url": "https://github.com/inyfinn/InyfiTV/releases/download/v2.0.41/InyfiTV.apk"
     }
   ],
   "changelog": [
+    {
+      "versionCode": 1079,
+      "versionName": "v2.0.41",
+      "changes": "* Nauka bez znaczników z całego poprzedniego odcinka: opening i ending znalezione także wtedy, gdy w obu odcinkach leżą w środku filmu (np. po długiej scenie na początku)\n* Podsumowanie poprzedniego odcinka na początku nie jest brane za opening"
+    },
     {
       "versionCode": 1078,
       "versionName": "v2.0.40",
