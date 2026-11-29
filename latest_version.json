@@ -2,20 +2,25 @@
   "channels": [
     {
       "name": "release",
-      "latestVersionName": "v2.0.36",
-      "latestVersionCode": 1074,
+      "latestVersionName": "v2.0.37",
+      "latestVersionCode": 1075,
       "minAPI": 24,
-      "url": "https://github.com/inyfinn/InyfiTV/releases/download/v2.0.36/InyfiTV.apk"
+      "url": "https://github.com/inyfinn/InyfiTV/releases/download/v2.0.37/InyfiTV.apk"
     },
     {
       "name": "beta",
-      "latestVersionName": "v2.0.36",
-      "latestVersionCode": 1074,
+      "latestVersionName": "v2.0.37",
+      "latestVersionCode": 1075,
       "minAPI": 24,
-      "url": "https://github.com/inyfinn/InyfiTV/releases/download/v2.0.36/InyfiTV.apk"
+      "url": "https://github.com/inyfinn/InyfiTV/releases/download/v2.0.37/InyfiTV.apk"
     }
   ],
   "changelog": [
+    {
+      "versionCode": 1075,
+      "versionName": "v2.0.37",
+      "changes": "* Tryb „Zawsze” pomija sam także opening i ending nauczone z poprzednich odcinków (wcześniej pokazywał tylko „Pomiń”)\n* Podsłuch dźwięku, który właśnie gra: pomijanie działa także na źródłach, z których nie da się przeczytać dźwięku z wyprzedzeniem\n* Skok po późnym rozpoznaniu: gdy dźwięk rozpozna część po kilku sekundach, pomija resztę części"
+    },
     {
       "versionCode": 1074,
       "versionName": "v2.0.36",
