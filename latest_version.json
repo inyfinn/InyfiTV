@@ -2,20 +2,25 @@
   "channels": [
     {
       "name": "release",
-      "latestVersionName": "v2.0.42",
-      "latestVersionCode": 1080,
+      "latestVersionName": "v2.0.43",
+      "latestVersionCode": 1081,
       "minAPI": 24,
-      "url": "https://github.com/inyfinn/InyfiTV/releases/download/v2.0.42/InyfiTV.apk"
+      "url": "https://github.com/inyfinn/InyfiTV/releases/download/v2.0.43/InyfiTV.apk"
     },
     {
       "name": "beta",
-      "latestVersionName": "v2.0.42",
-      "latestVersionCode": 1080,
+      "latestVersionName": "v2.0.43",
+      "latestVersionCode": 1081,
       "minAPI": 24,
-      "url": "https://github.com/inyfinn/InyfiTV/releases/download/v2.0.42/InyfiTV.apk"
+      "url": "https://github.com/inyfinn/InyfiTV/releases/download/v2.0.43/InyfiTV.apk"
     }
   ],
   "changelog": [
+    {
+      "versionCode": 1081,
+      "versionName": "v2.0.43",
+      "changes": "* Pomijanie: dźwięk odcinka czytany w tle bez limitu (domyślnie) — ending 1080p zdąży się wczytać. Wcześniej stałe 400 KB/s czytało wolniej, niż film się odtwarza\n* Ustawienia › Pomijanie (i panel w odtwarzaczu): „Limit czytania dźwięku w tle” — Bez limitu, 200, 400, 600, 1000, 2000 KB/s albo „Własny…”\n* Diagnostyka: linia planu czytania pokazuje ustawiony limit\n* Połączenie z telewizorem: przyciski w dwóch kolumnach z pełnymi nazwami; przy Udostępnij prawdziwa nazwa pliku; ten sam plik dwa razy zachowuje rozszerzenie (np. „(1).tar.gz”)"
+    },
     {
       "versionCode": 1080,
       "versionName": "v2.0.42",
