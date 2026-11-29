@@ -2,20 +2,25 @@
   "channels": [
     {
       "name": "release",
-      "latestVersionName": "v2.0.35",
-      "latestVersionCode": 1073,
+      "latestVersionName": "v2.0.36",
+      "latestVersionCode": 1074,
       "minAPI": 24,
-      "url": "https://github.com/inyfinn/InyfiTV/releases/download/v2.0.35/InyfiTV.apk"
+      "url": "https://github.com/inyfinn/InyfiTV/releases/download/v2.0.36/InyfiTV.apk"
     },
     {
       "name": "beta",
-      "latestVersionName": "v2.0.35",
-      "latestVersionCode": 1073,
+      "latestVersionName": "v2.0.36",
+      "latestVersionCode": 1074,
       "minAPI": 24,
-      "url": "https://github.com/inyfinn/InyfiTV/releases/download/v2.0.35/InyfiTV.apk"
+      "url": "https://github.com/inyfinn/InyfiTV/releases/download/v2.0.36/InyfiTV.apk"
     }
   ],
   "changelog": [
+    {
+      "versionCode": 1074,
+      "versionName": "v2.0.36",
+      "changes": "* Pomijanie: gdy openingu albo endingu nie ma w pierwszych 5 / ostatnich 4 minutach, aplikacja szuka go w tle także w środku filmu\n* Nauka z sąsiedniego odcinka w tle (gdzie strona podaje plik filmu), do wyłączenia w ustawieniach pomijania\n* Diagnostyka w samym odtwarzaczu: ustawienia wideo › „Diagnostyka” (na górze blok POMIJANIE z powodem) i „Zapisz odciski pomijania”\n* Pytanie „Pomijać zawsze?”: przyciski „Tak, zawsze” / „Nie” wybierane Lewo/Prawo, 20 s\n* Jeden wygląd Kino w odtwarzaczu (dymki zamiast niebieskich prostokątów, także zaznaczanie openingu) i w ekranach TV\n* Nowa zasłona ładowania odcinka: nazwa strony, tytuł, tło z kadrem, cienki pasek na dole\n* Wybór miejsca źródła: ikona w prawym górnym rogu albo przycisk w lewym dolnym (ustawienia odtwarzacza)\n* Start: sekcje niżej, „Oglądaj dalej” ▾ z wyborem strony; własna nazwa urządzenia, „Otwarte karty: <urządzenie>”\n* naszeanime: przeglądarka przedstawia się jak Chrome; Diagnostyka pokazuje odmowy ramek odtwarzaczy i blokady"
+    },
     {
       "versionCode": 1073,
       "versionName": "v2.0.35",
