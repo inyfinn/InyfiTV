@@ -2,20 +2,25 @@
   "channels": [
     {
       "name": "release",
-      "latestVersionName": "v2.0.37",
-      "latestVersionCode": 1075,
+      "latestVersionName": "v2.0.38",
+      "latestVersionCode": 1076,
       "minAPI": 24,
-      "url": "https://github.com/inyfinn/InyfiTV/releases/download/v2.0.37/InyfiTV.apk"
+      "url": "https://github.com/inyfinn/InyfiTV/releases/download/v2.0.38/InyfiTV.apk"
     },
     {
       "name": "beta",
-      "latestVersionName": "v2.0.37",
-      "latestVersionCode": 1075,
+      "latestVersionName": "v2.0.38",
+      "latestVersionCode": 1076,
       "minAPI": 24,
-      "url": "https://github.com/inyfinn/InyfiTV/releases/download/v2.0.37/InyfiTV.apk"
+      "url": "https://github.com/inyfinn/InyfiTV/releases/download/v2.0.38/InyfiTV.apk"
     }
   ],
   "changelog": [
+    {
+      "versionCode": 1076,
+      "versionName": "v2.0.38",
+      "changes": "* Zmiana źródła w odtwarzaczu na naszeanime.pl (lista „Własny player”): ikona albo przycisk „Źródło” i wiersz w ustawieniach wideo; Diagnostyka pokazuje, co znalazła na stronie\n* Telefon w wyglądzie Kino: Start z „Oglądaj dalej” u góry, zakładki i karty, ustawienia i menu w tym samym stylu co TV"
+    },
     {
       "versionCode": 1075,
       "versionName": "v2.0.37",
