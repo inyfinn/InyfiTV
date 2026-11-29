@@ -2,20 +2,25 @@
   "channels": [
     {
       "name": "release",
-      "latestVersionName": "v2.0.34",
-      "latestVersionCode": 1072,
+      "latestVersionName": "v2.0.35",
+      "latestVersionCode": 1073,
       "minAPI": 24,
-      "url": "https://github.com/inyfinn/InyfiTV/releases/download/v2.0.34/InyfiTV.apk"
+      "url": "https://github.com/inyfinn/InyfiTV/releases/download/v2.0.35/InyfiTV.apk"
     },
     {
       "name": "beta",
-      "latestVersionName": "v2.0.34",
-      "latestVersionCode": 1072,
+      "latestVersionName": "v2.0.35",
+      "latestVersionCode": 1073,
       "minAPI": 24,
-      "url": "https://github.com/inyfinn/InyfiTV/releases/download/v2.0.34/InyfiTV.apk"
+      "url": "https://github.com/inyfinn/InyfiTV/releases/download/v2.0.35/InyfiTV.apk"
     }
   ],
   "changelog": [
+    {
+      "versionCode": 1073,
+      "versionName": "v2.0.35",
+      "changes": "* Przewijanie: przytrzymanie Lewo/Prawo domyślnie 150 s na sekundę; przy zaznaczaniu openingu albo endingu po postawieniu początku zwalnia do 40 s/s\n* Ustawienia › Przewijanie: „Własna…” — wpisz dowolną liczbę skoku albo prędkości\n* Plakietka „Następny odcinek” w trakcie odcinka zniknęła. Nowe ustawienie „Następny odcinek po zakończeniu”: Wyłączone / Pytaj / Sam po 3, 5 albo 10 s (domyślnie 5 s). Na końcu karta „Następny odcinek za 5…”: OK przełącza od razu, Wstecz anuluje\n* Pomijanie w trybie „Zawsze”: „Pomijam opening za 5…” z paskiem i zaznaczonym „Nie pomijaj” (OK albo Wstecz = nie pomijaj); w trybie „Pytaj” zaznaczony przycisk „Pomiń opening”"
+    },
     {
       "versionCode": 1072,
       "versionName": "v2.0.34",
