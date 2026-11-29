@@ -2,20 +2,25 @@
   "channels": [
     {
       "name": "release",
-      "latestVersionName": "v2.0.33",
-      "latestVersionCode": 1071,
+      "latestVersionName": "v2.0.34",
+      "latestVersionCode": 1072,
       "minAPI": 24,
-      "url": "https://github.com/inyfinn/InyfiTV/releases/download/v2.0.33/InyfiTV.apk"
+      "url": "https://github.com/inyfinn/InyfiTV/releases/download/v2.0.34/InyfiTV.apk"
     },
     {
       "name": "beta",
-      "latestVersionName": "v2.0.33",
-      "latestVersionCode": 1071,
+      "latestVersionName": "v2.0.34",
+      "latestVersionCode": 1072,
       "minAPI": 24,
-      "url": "https://github.com/inyfinn/InyfiTV/releases/download/v2.0.33/InyfiTV.apk"
+      "url": "https://github.com/inyfinn/InyfiTV/releases/download/v2.0.34/InyfiTV.apk"
     }
   ],
   "changelog": [
+    {
+      "versionCode": 1072,
+      "versionName": "v2.0.34",
+      "changes": "* Po powrocie do aplikacji (Android odtworzył ekran) strona odcinka nie włącza już filmu sama: film rusza dopiero po Twoim naciśnięciu\n* Wygląd Kino: biały fokus także na zasłonie ładowania i przyciskach odtwarzacza\n* Ekran Telefon: napis „Na razie nic” widać w całości\n* Pobrane: ikona i pasek postępu czytelne na zaznaczonym wierszu\n* Wersje: zainstalowana wersja nie ma przycisku instalacji, notatki bez znaków „##”"
+    },
     {
       "versionCode": 1071,
       "versionName": "v2.0.33",
