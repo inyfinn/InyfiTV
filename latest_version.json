@@ -2,20 +2,25 @@
   "channels": [
     {
       "name": "release",
-      "latestVersionName": "v2.0.41",
-      "latestVersionCode": 1079,
+      "latestVersionName": "v2.0.42",
+      "latestVersionCode": 1080,
       "minAPI": 24,
-      "url": "https://github.com/inyfinn/InyfiTV/releases/download/v2.0.41/InyfiTV.apk"
+      "url": "https://github.com/inyfinn/InyfiTV/releases/download/v2.0.42/InyfiTV.apk"
     },
     {
       "name": "beta",
-      "latestVersionName": "v2.0.41",
-      "latestVersionCode": 1079,
+      "latestVersionName": "v2.0.42",
+      "latestVersionCode": 1080,
       "minAPI": 24,
-      "url": "https://github.com/inyfinn/InyfiTV/releases/download/v2.0.41/InyfiTV.apk"
+      "url": "https://github.com/inyfinn/InyfiTV/releases/download/v2.0.42/InyfiTV.apk"
     }
   ],
   "changelog": [
+    {
+      "versionCode": 1080,
+      "versionName": "v2.0.42",
+      "changes": "* Pliki między telefonem a telewizorem w obie strony: na telefonie ⋮ › Połączenie z telewizorem › „Wyślij plik na telewizor” (albo Udostępnij › InyfiTV) — plik trafia do Pobranych na TV\n* Na TV w Pobranych przy pliku „Wyślij na telefon”; na telefonie „Pliki z telewizora” — zapis w Pobranych i Udostępnij. Odciski pomijania i diagnostyka idą tą samą drogą\n* Pliki do 500 MB, z postępem, tylko przez sieć domową"
+    },
     {
       "versionCode": 1079,
       "versionName": "v2.0.41",
