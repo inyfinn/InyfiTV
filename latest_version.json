@@ -2,20 +2,25 @@
   "channels": [
     {
       "name": "release",
-      "latestVersionName": "v2.0.45",
-      "latestVersionCode": 1083,
+      "latestVersionName": "v2.0.46",
+      "latestVersionCode": 1084,
       "minAPI": 24,
-      "url": "https://github.com/inyfinn/InyfiTV/releases/download/v2.0.45/InyfiTV.apk"
+      "url": "https://github.com/inyfinn/InyfiTV/releases/download/v2.0.46/InyfiTV.apk"
     },
     {
       "name": "beta",
-      "latestVersionName": "v2.0.45",
-      "latestVersionCode": 1083,
+      "latestVersionName": "v2.0.46",
+      "latestVersionCode": 1084,
       "minAPI": 24,
-      "url": "https://github.com/inyfinn/InyfiTV/releases/download/v2.0.45/InyfiTV.apk"
+      "url": "https://github.com/inyfinn/InyfiTV/releases/download/v2.0.46/InyfiTV.apk"
     }
   ],
   "changelog": [
+    {
+      "versionCode": 1084,
+      "versionName": "v2.0.46",
+      "changes": "* Pomijanie: jedna droga — wzorzec dźwięku z Twojego znacznika szukany w całym odcinku. Stare warstwy (uczenie z okien dwóch odcinków, czytanie sąsiedniego odcinka) wyłączone\n* Naprawione: po poprawieniu znacznika w innym odcinku aplikacja ogłaszała opening „w czasie znacznika” bez sprawdzenia dźwięku\n* Nowe ustawienie „Wymagana zgodność dźwięku”: 64 / 68 / 72 (domyślnie) / 74 / 77 / 81% albo własna 60–90%. Dotąd próg 78% odrzucał część prawdziwych openingów\n* Diagnostyka: werdykt na odcinek, np. „Opening: znaleziony o 1:52–3:24, zgodność 85%” albo „NIE znaleziony: przeczytano 100% ścieżki, najlepsza zgodność 62% przy 0:55”; każda zmiana jakości obrazu; host i kod przy błędzie odtwarzania\n* Czytanie dźwięku w tle dopiero przy 30 s zapasu bufora odtwarzacza\n* Odtwarzacz: „Przełączanie odcinków” — Standardowe (jak dotąd) albo Z wyprzedzeniem (następny odcinek przygotowywany 5 minut przed końcem; działa, gdy strona podaje plik w swojej treści)\n* Telefon sam odbiera pliki wysłane z telewizora (przy otwartym InyfiTV, co 20 s) i pokazuje prawdziwy stan połączenia z każdym telewizorem\n* Telewizor, zakładka Telefon: pisanie z telefonu, karty z telefonu, pliki na telefonie, wysyłanie pliku, połączenie\n* Pobrane: „Otwórz folder” znajduje menedżer plików albo pokazuje pliki w aplikacji (otwórz, udostępnij, wyślij, zmień nazwę, usuń); wyraźne zaznaczenie, kursor nie znika przy pustej liście\n* Start: miniatury dla kart bez obrazka, ta sama seria raz, „Następne w kolejce” niżej, mniejsze „Wznów” i „Więcej”, szerszy „Szukaj”\n* Nowa ikona i banner (jasny ∞), animacja przy uruchomieniu z przełącznikiem w ustawieniach"
+    },
     {
       "versionCode": 1083,
       "versionName": "v2.0.45",
