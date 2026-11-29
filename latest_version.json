@@ -2,20 +2,25 @@
   "channels": [
     {
       "name": "release",
-      "latestVersionName": "v2.0.44",
-      "latestVersionCode": 1082,
+      "latestVersionName": "v2.0.45",
+      "latestVersionCode": 1083,
       "minAPI": 24,
-      "url": "https://github.com/inyfinn/InyfiTV/releases/download/v2.0.44/InyfiTV.apk"
+      "url": "https://github.com/inyfinn/InyfiTV/releases/download/v2.0.45/InyfiTV.apk"
     },
     {
       "name": "beta",
-      "latestVersionName": "v2.0.44",
-      "latestVersionCode": 1082,
+      "latestVersionName": "v2.0.45",
+      "latestVersionCode": 1083,
       "minAPI": 24,
-      "url": "https://github.com/inyfinn/InyfiTV/releases/download/v2.0.44/InyfiTV.apk"
+      "url": "https://github.com/inyfinn/InyfiTV/releases/download/v2.0.45/InyfiTV.apk"
     }
   ],
   "changelog": [
+    {
+      "versionCode": 1083,
+      "versionName": "v2.0.45",
+      "changes": "* Pomijanie: zapisane okna openingu/endingu trzymają drugi odcisk przesunięty o pół kroku — nauka z dwóch odcinków i od sąsiedniego odcinka też nie zależy już od tego, gdzie zaczęło się czytanie (okna zapisane wcześniej działają jak dotąd)\n* Pomijanie: ending, który trwa do samego końca pliku, jest uczony także przy czytaniu całego odcinka\n* Połączenie z telewizorem: po znalezieniu TV pod nowym adresem wysyłanie sesji, logowanie i otwieranie strony ponawiają się same (raz) — bez komunikatu „nie odpowiada” i drugiej próby\n* „Sparuj ponownie” pojawia się dopiero po sprawdzeniu, czy TV nie zmienił adresu"
+    },
     {
       "versionCode": 1082,
       "versionName": "v2.0.44",
