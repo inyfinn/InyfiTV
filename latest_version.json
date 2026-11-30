@@ -2,20 +2,25 @@
   "channels": [
     {
       "name": "release",
-      "latestVersionName": "v2.0.49",
-      "latestVersionCode": 1087,
+      "latestVersionName": "v2.0.50",
+      "latestVersionCode": 1088,
       "minAPI": 24,
-      "url": "https://github.com/inyfinn/InyfiTV/releases/download/v2.0.49/InyfiTV.apk"
+      "url": "https://github.com/inyfinn/InyfiTV/releases/download/v2.0.50/InyfiTV.apk"
     },
     {
       "name": "beta",
-      "latestVersionName": "v2.0.49",
-      "latestVersionCode": 1087,
+      "latestVersionName": "v2.0.50",
+      "latestVersionCode": 1088,
       "minAPI": 24,
-      "url": "https://github.com/inyfinn/InyfiTV/releases/download/v2.0.49/InyfiTV.apk"
+      "url": "https://github.com/inyfinn/InyfiTV/releases/download/v2.0.50/InyfiTV.apk"
     }
   ],
   "changelog": [
+    {
+      "versionCode": 1088,
+      "versionName": "v2.0.50",
+      "changes": "* Wyniki szukania anime: oznaczenie źródła do wyboru w Ustawienia → Wygląd: Bąbelek z nazwą strony (domyślnie), Pasek z literami (lekki gradient z lewej i SH / OA / NA) albo Podpis w kolorze strony\n* Przytrzymane OK na wyniku otwiera menu: Otwórz stronę serii, Obejrzyj odcinek 1 (ogladajanime.pl), Dodaj do ulubionych, Dodaj do Oglądaj dalej\n* Oceny: przytrzymane OK na karcie serii (albo „Więcej”) → „Oceń”, dziesięć małych gwiazdek; ocena pokazuje się na karcie jako ★ z liczbą i zostaje w aplikacji (nie jest wysyłana na strony)\n* Pole szukania nie prześwituje już nad napisami paska, gdy fokus stoi na ikonie telefonu"
+    },
     {
       "versionCode": 1087,
       "versionName": "v2.0.49",
