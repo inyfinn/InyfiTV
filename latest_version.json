@@ -2,20 +2,25 @@
   "channels": [
     {
       "name": "release",
-      "latestVersionName": "v2.0.50",
-      "latestVersionCode": 1088,
+      "latestVersionName": "v2.0.51",
+      "latestVersionCode": 1089,
       "minAPI": 24,
-      "url": "https://github.com/inyfinn/InyfiTV/releases/download/v2.0.50/InyfiTV.apk"
+      "url": "https://github.com/inyfinn/InyfiTV/releases/download/v2.0.51/InyfiTV.apk"
     },
     {
       "name": "beta",
-      "latestVersionName": "v2.0.50",
-      "latestVersionCode": 1088,
+      "latestVersionName": "v2.0.51",
+      "latestVersionCode": 1089,
       "minAPI": 24,
-      "url": "https://github.com/inyfinn/InyfiTV/releases/download/v2.0.50/InyfiTV.apk"
+      "url": "https://github.com/inyfinn/InyfiTV/releases/download/v2.0.51/InyfiTV.apk"
     }
   ],
   "changelog": [
+    {
+      "versionCode": 1089,
+      "versionName": "v2.0.51",
+      "changes": "* shinden.pl: aplikacja rozpoznaje stronę odcinka (seria, numer, następny i poprzedni odcinek) i listę playerów jako „Źródło” w odtwarzaczu. Przy bramce „Blokujesz reklamy” i oknie z odliczaniem kursor sam staje na polu wyboru, potem na „Pokaż playery” i „OK”; naciskasz tylko OK\n* naszeanime.pl: gdy filtr „Obejrzane” ukrywa odcinki, aplikacja sama go wyłącza, żeby widzieć całą listę\n* Tryb uczenia strony (menu „···” → Ta strona → „Naucz aplikację tej strony”): wskazujesz kursorem następny odcinek, poprzedni i odcinek z listy, a aplikacja zapamiętuje to dla tej strony. „Zapomnij tę stronę” cofa naukę\n* „Obejrzyj odcinek 1” w menu wyniku szukania działa też dla shinden.pl\n* wbijam.pl nie jest już kaflem domyślnym (tam nie ma filmów, tylko odsyłacze); istniejący kafel zostaje, dopóki go nie usuniesz"
+    },
     {
       "versionCode": 1088,
       "versionName": "v2.0.50",
