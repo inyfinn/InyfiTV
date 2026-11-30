@@ -2,20 +2,25 @@
   "channels": [
     {
       "name": "release",
-      "latestVersionName": "v2.0.47",
-      "latestVersionCode": 1085,
+      "latestVersionName": "v2.0.48",
+      "latestVersionCode": 1086,
       "minAPI": 24,
-      "url": "https://github.com/inyfinn/InyfiTV/releases/download/v2.0.47/InyfiTV.apk"
+      "url": "https://github.com/inyfinn/InyfiTV/releases/download/v2.0.48/InyfiTV.apk"
     },
     {
       "name": "beta",
-      "latestVersionName": "v2.0.47",
-      "latestVersionCode": 1085,
+      "latestVersionName": "v2.0.48",
+      "latestVersionCode": 1086,
       "minAPI": 24,
-      "url": "https://github.com/inyfinn/InyfiTV/releases/download/v2.0.47/InyfiTV.apk"
+      "url": "https://github.com/inyfinn/InyfiTV/releases/download/v2.0.48/InyfiTV.apk"
     }
   ],
   "changelog": [
+    {
+      "versionCode": 1086,
+      "versionName": "v2.0.48",
+      "changes": "* Szukaj na Starcie ma dwa tryby: „Przeglądarka” (jak dotąd: adres, wyszukiwarka) i „Anime”. Wybór jest pamiętany\n* Tryb Anime: wpisujesz tytuł raz, a pod polem pojawiają się Twoje serie z „Oglądaj dalej” oraz wiersze „Szukaj »tytuł« na shinden.pl / ogladajanime.pl / naszeanime.pl”. OK otwiera wyniki tej strony; na naszeanime.pl aplikacja otwiera stronę i wpisuje tytuł w jej wyszukiwarkę"
+    },
     {
       "versionCode": 1085,
       "versionName": "v2.0.47",
