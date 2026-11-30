@@ -2,20 +2,25 @@
   "channels": [
     {
       "name": "release",
-      "latestVersionName": "v2.0.46",
-      "latestVersionCode": 1084,
+      "latestVersionName": "v2.0.47",
+      "latestVersionCode": 1085,
       "minAPI": 24,
-      "url": "https://github.com/inyfinn/InyfiTV/releases/download/v2.0.46/InyfiTV.apk"
+      "url": "https://github.com/inyfinn/InyfiTV/releases/download/v2.0.47/InyfiTV.apk"
     },
     {
       "name": "beta",
-      "latestVersionName": "v2.0.46",
-      "latestVersionCode": 1084,
+      "latestVersionName": "v2.0.47",
+      "latestVersionCode": 1085,
       "minAPI": 24,
-      "url": "https://github.com/inyfinn/InyfiTV/releases/download/v2.0.46/InyfiTV.apk"
+      "url": "https://github.com/inyfinn/InyfiTV/releases/download/v2.0.47/InyfiTV.apk"
     }
   ],
   "changelog": [
+    {
+      "versionCode": 1085,
+      "versionName": "v2.0.47",
+      "changes": "* Następny odcinek: przycisk pojawia się dopiero na 3 sekundy przed końcem filmu i odlicza do końca, więc niczego nie zasłania wcześniej\n* Nowe ustawienie odtwarzacza „Wygląd przycisku następnego odcinka”: Mały przycisk (jak dotąd) albo Karta z miniaturą następnego odcinka (w prawym dolnym rogu, ok. 30% szerokości)"
+    },
     {
       "versionCode": 1084,
       "versionName": "v2.0.46",
