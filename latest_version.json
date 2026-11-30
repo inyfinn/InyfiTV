@@ -2,20 +2,25 @@
   "channels": [
     {
       "name": "release",
-      "latestVersionName": "v2.0.48",
-      "latestVersionCode": 1086,
+      "latestVersionName": "v2.0.49",
+      "latestVersionCode": 1087,
       "minAPI": 24,
-      "url": "https://github.com/inyfinn/InyfiTV/releases/download/v2.0.48/InyfiTV.apk"
+      "url": "https://github.com/inyfinn/InyfiTV/releases/download/v2.0.49/InyfiTV.apk"
     },
     {
       "name": "beta",
-      "latestVersionName": "v2.0.48",
-      "latestVersionCode": 1086,
+      "latestVersionName": "v2.0.49",
+      "latestVersionCode": 1087,
       "minAPI": 24,
-      "url": "https://github.com/inyfinn/InyfiTV/releases/download/v2.0.48/InyfiTV.apk"
+      "url": "https://github.com/inyfinn/InyfiTV/releases/download/v2.0.49/InyfiTV.apk"
     }
   ],
   "changelog": [
+    {
+      "versionCode": 1087,
+      "versionName": "v2.0.49",
+      "changes": "* Tryb Anime w szukaniu na Starcie pokazuje teraz tytuły znalezione na Twoich stronach: po OK aplikacja szuka w tle na shinden.pl i ogladajanime.pl (naszeanime.pl, gdy strona wpuści) i układa wyniki seriami i sezonami\n* Każdy wiersz ma oznaczenie źródła (kolorowy kwadrat i nazwa strony), sezon i część, a z shindena także rok i liczbę odcinków. OK otwiera stronę serii\n* Wyniki dochodzą strona po stronie w około sekundę; to samo zapytanie drugi raz pokazuje się od razu. Wiersze „Szukaj »tytuł« na …” zostają na dole jako zapas"
+    },
     {
       "versionCode": 1086,
       "versionName": "v2.0.48",
