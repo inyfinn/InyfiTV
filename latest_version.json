@@ -2,20 +2,25 @@
   "channels": [
     {
       "name": "release",
-      "latestVersionName": "v2.0.51",
-      "latestVersionCode": 1089,
+      "latestVersionName": "v2.0.52",
+      "latestVersionCode": 1090,
       "minAPI": 24,
-      "url": "https://github.com/inyfinn/InyfiTV/releases/download/v2.0.51/InyfiTV.apk"
+      "url": "https://github.com/inyfinn/InyfiTV/releases/download/v2.0.52/InyfiTV.apk"
     },
     {
       "name": "beta",
-      "latestVersionName": "v2.0.51",
-      "latestVersionCode": 1089,
+      "latestVersionName": "v2.0.52",
+      "latestVersionCode": 1090,
       "minAPI": 24,
-      "url": "https://github.com/inyfinn/InyfiTV/releases/download/v2.0.51/InyfiTV.apk"
+      "url": "https://github.com/inyfinn/InyfiTV/releases/download/v2.0.52/InyfiTV.apk"
     }
   ],
   "changelog": [
+    {
+      "versionCode": 1090,
+      "versionName": "v2.0.52",
+      "changes": "* Jakość w odtwarzaczu znowu do wyboru: wiersz „Jakość” jest zawsze w panelu — Auto, Najwyższa (wymuszona) i każdy wariant z bitrate, np. „1080p · 4,2 Mb/s”\n* Mniej pikselozy po przewinięciu: rozpoznawanie openingu po dźwięku nie zabiera już łącza odtwarzaczowi — czeka 10 s po każdym przewinięciu i otwiera najwyżej jedno połączenie\n* Błąd sieci w trakcie filmu (także przy pomijaniu openingu) nie kończy oglądania: odtwarzacz sam próbuje jeszcze do 3 razy\n* Diagnostyka pokazuje, jaki wariant i bitrate naprawdę gra, także zaraz po przewinięciu\n* Dokładanie klatek zostaje włączone, gdy je włączysz; przy gubieniu klatek panel płynności tylko o tym mówi\n* Tunelowanie: gdy po starcie albo przewinięciu nie ma dźwięku przez 3 s, odtwarzacz sam przechodzi bez tunelowania i zapamiętuje to dla urządzenia\n* Lżejsze zaznaczenie przycisków w odtwarzaczu (bez grubego ciemnego obrysu)\n* Tryb „Lekki” dokładania klatek liczy w 900p zamiast 720p (ostrzejszy obraz)\n* ogladajanime.pl: wiersz „Źródło” czeka, aż strona załaduje listę, i mówi „Strona ładuje źródła…”; ekran przejścia mówi wprost, gdy strona nie pozwala przygotować następnego odcinka wcześniej"
+    },
     {
       "versionCode": 1089,
       "versionName": "v2.0.51",
