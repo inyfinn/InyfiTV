@@ -2,13 +2,17 @@
 
 InyfiTV to przeglądarka internetowa na Android TV, stworzona z myślą o wygodnym oglądaniu filmów i seriali oraz obsłudze za pomocą pilota.
 
-**[Pobierz InyfiTV 2.0.30 (APK)](https://github.com/inyfinn/InyfiTV/releases/download/v2.0.30/InyfiTV.apk)** · [Wszystkie wydania](https://github.com/inyfinn/InyfiTV/releases)
+**[Pobierz InyfiTV 2.0.52 (APK)](https://github.com/inyfinn/InyfiTV/releases/download/v2.0.52/InyfiTV.apk)** · [Wszystkie wydania](https://github.com/inyfinn/InyfiTV/releases)
 
 ![Ekran startowy InyfiTV](docs/start.png)
 
 ## Najważniejsze funkcje
 
 - Ciemny interfejs dostosowany do ekranów telewizorów.
+- Start jak w serwisie VOD: odcinek, który oglądasz, z minutą, w której skończyłeś, i kolejka seriali ze wszystkich stron.
+- Szukanie anime naraz na shinden.pl, ogladajanime.pl i naszeanime.pl: wyniki z oznaczeniem źródła, sezonem i częścią.
+- Własne oceny serii (1–10) widoczne na kartach.
+- Tryb uczenia: pokazujesz aplikacji na nieznanej stronie, gdzie jest następny odcinek i lista odcinków.
 - Ulubione strony w formie konfigurowalnych kafelków.
 - Zmiana nazw, kolorów i kolejności zakładek.
 - Sekcja „Oglądaj dalej” z ręcznie dodawanymi stronami.
@@ -52,9 +56,18 @@ Połączenie nie wymaga zewnętrznego serwera ani instalowania dodatkowej aplika
 
 > **Uwaga:** w obecnej wersji komunikacja między telefonem a telewizorem nie jest szyfrowana. Korzystaj z niej tylko w zaufanej sieci domowej.
 
+## Szukanie anime
+
+Pole szukania na Starcie ma dwa tryby: „Przeglądarka” (adres albo wyszukiwarka) i „Anime”. W trybie Anime wpisujesz tytuł raz, a aplikacja w tle szuka go na Twoich stronach i układa wyniki seriami i sezonami. Przy każdym wyniku widać, skąd jest: bąbelek z nazwą strony, pasek z literami albo podpis (do wyboru w Ustawienia → Wygląd). OK otwiera serię, przytrzymane OK daje menu: obejrzyj odcinek 1, dodaj do ulubionych, dodaj do „Oglądaj dalej”.
+
 ## Odtwarzacz
 
-Filmy ze stron otwierają się we własnym odtwarzaczu InyfiTV, z przyciskami poprzedniego i następnego odcinka oraz wyborem źródła („Źródło”). Opening i ending są rozpoznawane po dźwięku z wyprzedzeniem, a przycisk „Pomiń opening” pojawia się przed ich początkiem. Motyw odtwarzacza („Krawędź”, „Cień”, „Kapsuła”) wybierasz w ustawieniach wideo.
+Filmy ze stron otwierają się we własnym odtwarzaczu InyfiTV, z przyciskami poprzedniego i następnego odcinka oraz wyborem źródła („Źródło”). Opening i ending są rozpoznawane po dźwięku: zaznaczasz je raz, a w kolejnych odcinkach aplikacja rozpoznaje tę samą muzykę, nawet w innej minucie. Motyw odtwarzacza („Krawędź”, „Cień”, „Kapsuła”) wybierasz w ustawieniach wideo.
+
+- Jakość do wyboru w panelu: Auto, Najwyższa albo konkretny wariant z bitrate.
+- Dokładanie klatek (24 → 60 kl./s) w trybie Lekkim albo Pełnym.
+- Tunelowanie z samonaprawą: gdy urządzenie gubi przy nim dźwięk, odtwarzacz sam przechodzi na zwykłą ścieżkę.
+- Przycisk następnego odcinka na 3 s przed końcem: mały przycisk albo karta z miniaturą.
 
 ![Odtwarzacz InyfiTV](docs/odtwarzacz.png)
 
@@ -72,9 +85,8 @@ Kolejne aktualizacje aplikacja pobiera samodzielnie i prosi o potwierdzenie inst
 
 ## W przygotowaniu
 
-- Następny odcinek przygotowywany w tle przed końcem bieżącego.
-
-- Lepsze działanie stron chronionych przez Cloudflare (np. naszeanime.pl).
+- Następny odcinek przygotowywany w tle na stronach, które ładują film skryptem (ogladajanime.pl, naszeanime.pl).
+- Tryb uczenia na telefonie i używanie nauczonych pól szukania i logowania.
 
 ## Status projektu
 
