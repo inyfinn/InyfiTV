@@ -2,20 +2,25 @@
   "channels": [
     {
       "name": "release",
-      "latestVersionName": "v2.0.52",
-      "latestVersionCode": 1090,
+      "latestVersionName": "v2.0.53",
+      "latestVersionCode": 1091,
       "minAPI": 24,
-      "url": "https://github.com/inyfinn/InyfiTV/releases/download/v2.0.52/InyfiTV.apk"
+      "url": "https://github.com/inyfinn/InyfiTV/releases/download/v2.0.53/InyfiTV.apk"
     },
     {
       "name": "beta",
-      "latestVersionName": "v2.0.52",
-      "latestVersionCode": 1090,
+      "latestVersionName": "v2.0.53",
+      "latestVersionCode": 1091,
       "minAPI": 24,
-      "url": "https://github.com/inyfinn/InyfiTV/releases/download/v2.0.52/InyfiTV.apk"
+      "url": "https://github.com/inyfinn/InyfiTV/releases/download/v2.0.53/InyfiTV.apk"
     }
   ],
   "changelog": [
+    {
+      "versionCode": 1091,
+      "versionName": "v2.0.53",
+      "changes": "* Następny odcinek przygotowuje się w tle 5 minut przed końcem (strona, Play, źródło): po końcu odcinka film rusza po ok. 2 s, bez ekranu „Jeszcze chwilka”, gdy przygotowanie zdążyło\n* Strona główna: miniatura oglądanej serii znowu widać na dużym kaflu i na karcie (zamiast samego koloru); miniatura następnego odcinka nie znika z karty\n* Kursor z przyciąganiem: pierwsze OK klika przycisk, przy którym stoi kursor, także zanim przyciąganie go dociągnie (np. „Zaloguj”)\n* Diagnostyka zapisuje zacięcia aplikacji dłuższe niż 0,7 s („Zacięcie aplikacji: … ms”)\n* Błąd odtwarzania: aplikacja najpierw sama próbuje świeżego adresu filmu, innego strumienia strony i ponownego wczytania strony; na karcie błędu jest „Diagnostyka na telefon”\n* Telefon sam pobiera pliki z telewizora do Pobranych i mówi, gdzie je zapisał\n* Synchronizacja: telefon sam synchronizuje się z telewizorami, gdy jest otwarty (start i co 15 min); synchronizują się też znaczniki openingu i endingu, „Pomijać zawsze” i ustawienia przewijania\n* Logowanie z kodu QR: na telefonie duży przycisk „Zaloguj telewizor w aplikacji InyfiTV”\n* Strona z kilkoma strumieniami (DASH i HLS) od razu otwiera pierwszy; wejście w środek openingu daje przycisk pominięcia\n* Tunelowanie samo się wyłącza, gdy obraz się zacina na danym telewizorze\n* Wyszukiwanie anime na stronach od 2 liter; okno wyboru nie gubi strony; bez rozmytej miniatury na ekranie przejścia"
+    },
     {
       "versionCode": 1090,
       "versionName": "v2.0.52",
