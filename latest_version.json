@@ -2,20 +2,25 @@
   "channels": [
     {
       "name": "release",
-      "latestVersionName": "v2.0.53",
-      "latestVersionCode": 1091,
+      "latestVersionName": "v2.0.54",
+      "latestVersionCode": 1092,
       "minAPI": 24,
-      "url": "https://github.com/inyfinn/InyfiTV/releases/download/v2.0.53/InyfiTV.apk"
+      "url": "https://github.com/inyfinn/InyfiTV/releases/download/v2.0.54/InyfiTV.apk"
     },
     {
       "name": "beta",
-      "latestVersionName": "v2.0.53",
-      "latestVersionCode": 1091,
+      "latestVersionName": "v2.0.54",
+      "latestVersionCode": 1092,
       "minAPI": 24,
-      "url": "https://github.com/inyfinn/InyfiTV/releases/download/v2.0.53/InyfiTV.apk"
+      "url": "https://github.com/inyfinn/InyfiTV/releases/download/v2.0.54/InyfiTV.apk"
     }
   ],
   "changelog": [
+    {
+      "versionCode": 1092,
+      "versionName": "v2.0.54",
+      "changes": "* Ekran główny Google TV / Android TV: rząd „InyfiTV: Oglądaj dalej” z plakatami serii i znaczkiem strony w prawym górnym rogu (OA, NA, SH, każda w swoim kolorze); seria trafia też do systemowego „Oglądaj dalej”. Karta otwiera odcinek od miejsca, w którym skończyłeś\n* Strona główna: karta „Oglądaj dalej” pokazuje okładkę serii zamiast samego gradientu. Gdy strona nie dała miniatury, aplikacja sama bierze obrazek z odcinka (og:image)\n* Telefon: film włączony dotknięciem na stronie otwiera się w odtwarzaczu InyfiTV, a nie w odtwarzaczu strony\n* Telefon: zamiast „Wyślij na telefon” jest „Wyślij na telewizor”; przy kilku telewizorach aplikacja pyta, na który\n* Telefon: „Połącz z telewizorem” zastąpiła lista „Telewizory” (stan każdego, Otwórz, Użyj, Usuń, Dodaj telewizor)\n* Telefon: diagnostyka odtwarzacza zapisuje się do Pobranych zamiast „na telefon”"
+    },
     {
       "versionCode": 1091,
       "versionName": "v2.0.53",
