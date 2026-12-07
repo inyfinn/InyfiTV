@@ -2,20 +2,25 @@
   "channels": [
     {
       "name": "release",
-      "latestVersionName": "v2.0.56",
-      "latestVersionCode": 1094,
+      "latestVersionName": "v2.0.57",
+      "latestVersionCode": 1095,
       "minAPI": 24,
-      "url": "https://github.com/inyfinn/InyfiTV/releases/download/v2.0.56/InyfiTV.apk"
+      "url": "https://github.com/inyfinn/InyfiTV/releases/download/v2.0.57/InyfiTV.apk"
     },
     {
       "name": "beta",
-      "latestVersionName": "v2.0.56",
-      "latestVersionCode": 1094,
+      "latestVersionName": "v2.0.57",
+      "latestVersionCode": 1095,
       "minAPI": 24,
-      "url": "https://github.com/inyfinn/InyfiTV/releases/download/v2.0.56/InyfiTV.apk"
+      "url": "https://github.com/inyfinn/InyfiTV/releases/download/v2.0.57/InyfiTV.apk"
     }
   ],
   "changelog": [
+    {
+      "versionCode": 1095,
+      "versionName": "v2.0.57",
+      "changes": "* ogladajanime.pl: następny odcinek znów przygotowuje się w tle, 5 minut przed końcem, na stronie pod odtwarzaczem, czyli w przeglądarce jak przy zwykłym oglądaniu. Wcześniej ochrona Cloudflare przed automatami wyłączała to przygotowanie i przełączenie trwało ok. 15 s\n* Gdy strona następnego odcinka prosi o potwierdzenie „jestem człowiekiem”, aplikacja pokazuje ją z kursorem na polu do kliknięcia i niczego nie omija\n* Diagnostyka: dokładniejszy pomiar czasu wczytywania strony głównej"
+    },
     {
       "versionCode": 1094,
       "versionName": "v2.0.56",
