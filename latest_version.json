@@ -2,20 +2,25 @@
   "channels": [
     {
       "name": "release",
-      "latestVersionName": "v2.0.55",
-      "latestVersionCode": 1093,
+      "latestVersionName": "v2.0.56",
+      "latestVersionCode": 1094,
       "minAPI": 24,
-      "url": "https://github.com/inyfinn/InyfiTV/releases/download/v2.0.55/InyfiTV.apk"
+      "url": "https://github.com/inyfinn/InyfiTV/releases/download/v2.0.56/InyfiTV.apk"
     },
     {
       "name": "beta",
-      "latestVersionName": "v2.0.55",
-      "latestVersionCode": 1093,
+      "latestVersionName": "v2.0.56",
+      "latestVersionCode": 1094,
       "minAPI": 24,
-      "url": "https://github.com/inyfinn/InyfiTV/releases/download/v2.0.55/InyfiTV.apk"
+      "url": "https://github.com/inyfinn/InyfiTV/releases/download/v2.0.56/InyfiTV.apk"
     }
   ],
   "changelog": [
+    {
+      "versionCode": 1094,
+      "versionName": "v2.0.56",
+      "changes": "* Telefon: przesyłanie odcinka na Chromecasta (także telewizor z wbudowanym Chromecastem) z odtwarzacza InyfiTV\n* ogladajanime.pl: odcinek z karty „Oglądaj dalej” startuje w ok. 12 s, a następny odcinek po karcie końcowej w ok. 15 s (wcześniej 30–40 s)\n* Powrót na stronę główną (domek) szybszy: strona widoczna po ok. 0,8 s, karty gotowe po ok. 1,7 s\n* Odtwarzacz: gdy źródło wysyła za wolno, pod kółkiem ładowania pojawia się, ile KB/s wysyła i ile potrzebuje film\n* Poprawka: start innej serii nie wczytuje już ponownie odcinka poprzedniej\n* Tło „Oglądaj dalej” bez kolorowych kwadratów: kadr zapisuje się dopiero po 10 s płynnego odtwarzania"
+    },
     {
       "versionCode": 1093,
       "versionName": "v2.0.55",
