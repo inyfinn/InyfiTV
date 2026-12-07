@@ -2,20 +2,25 @@
   "channels": [
     {
       "name": "release",
-      "latestVersionName": "v2.0.57",
-      "latestVersionCode": 1095,
+      "latestVersionName": "v2.0.58",
+      "latestVersionCode": 1096,
       "minAPI": 24,
-      "url": "https://github.com/inyfinn/InyfiTV/releases/download/v2.0.57/InyfiTV.apk"
+      "url": "https://github.com/inyfinn/InyfiTV/releases/download/v2.0.58/InyfiTV.apk"
     },
     {
       "name": "beta",
-      "latestVersionName": "v2.0.57",
-      "latestVersionCode": 1095,
+      "latestVersionName": "v2.0.58",
+      "latestVersionCode": 1096,
       "minAPI": 24,
-      "url": "https://github.com/inyfinn/InyfiTV/releases/download/v2.0.57/InyfiTV.apk"
+      "url": "https://github.com/inyfinn/InyfiTV/releases/download/v2.0.58/InyfiTV.apk"
     }
   ],
   "changelog": [
+    {
+      "versionCode": 1096,
+      "versionName": "v2.0.58",
+      "changes": "* „Oglądaj dalej”: usunięta seria znika na dobre. Wcześniej jej miejsce od razu zajmowała karta tej samej serii z historii strony, bez przycisku „Odtwórz”, a OK otwierało przeglądarkę\n* Po usunięciu karty przycisk „Odtwórz” / „Wznów” wraca na nową kartę\n* Tło „Oglądaj dalej” w pełnej rozdzielczości 1920×1080 i lepszej jakości (wcześniej 960×540). Nowe tło pojawi się po minucie oglądania odcinka"
+    },
     {
       "versionCode": 1095,
       "versionName": "v2.0.57",
