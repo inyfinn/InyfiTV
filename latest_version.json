@@ -2,20 +2,25 @@
   "channels": [
     {
       "name": "release",
-      "latestVersionName": "v2.0.54",
-      "latestVersionCode": 1092,
+      "latestVersionName": "v2.0.55",
+      "latestVersionCode": 1093,
       "minAPI": 24,
-      "url": "https://github.com/inyfinn/InyfiTV/releases/download/v2.0.54/InyfiTV.apk"
+      "url": "https://github.com/inyfinn/InyfiTV/releases/download/v2.0.55/InyfiTV.apk"
     },
     {
       "name": "beta",
-      "latestVersionName": "v2.0.54",
-      "latestVersionCode": 1092,
+      "latestVersionName": "v2.0.55",
+      "latestVersionCode": 1093,
       "minAPI": 24,
-      "url": "https://github.com/inyfinn/InyfiTV/releases/download/v2.0.54/InyfiTV.apk"
+      "url": "https://github.com/inyfinn/InyfiTV/releases/download/v2.0.55/InyfiTV.apk"
     }
   ],
   "changelog": [
+    {
+      "versionCode": 1093,
+      "versionName": "v2.0.55",
+      "changes": "* Strona główna i ekran okładki odtwarzacza: tło z kadru odcinka na całą powierzchnię zamiast miniatury, także gdy ta sama seria jest na innej stronie\n* Karta „Oglądaj dalej” od razu otwiera odcinek w odtwarzaczu InyfiTV\n* Ustawienie „Przygotuj następny odcinek”: ile minut przed końcem (1–10, domyślnie 5) aplikacja szykuje następny odcinek\n* Odtwarzacz: ikony o 30% mniejsze i nie przeskakują, gdy pojawia się lub znika „Źródło”; lista źródeł nie znika po przejęciu odcinka\n* Pomijanie openingu działa także w jego trakcie; znaczniki openingu i endingu rozpoznane po dźwięku przechodzą między urządzeniami\n* Telefon: odtwarzacz InyfiTV z własnymi przyciskami, podpisem i pomijaniem openingu"
+    },
     {
       "versionCode": 1092,
       "versionName": "v2.0.54",
