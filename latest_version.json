@@ -2,20 +2,25 @@
   "channels": [
     {
       "name": "release",
-      "latestVersionName": "v2.0.60",
-      "latestVersionCode": 1098,
+      "latestVersionName": "v2.0.61",
+      "latestVersionCode": 1099,
       "minAPI": 24,
-      "url": "https://github.com/inyfinn/InyfiTV/releases/download/v2.0.60/InyfiTV.apk"
+      "url": "https://github.com/inyfinn/InyfiTV/releases/download/v2.0.61/InyfiTV.apk"
     },
     {
       "name": "beta",
-      "latestVersionName": "v2.0.60",
-      "latestVersionCode": 1098,
+      "latestVersionName": "v2.0.61",
+      "latestVersionCode": 1099,
       "minAPI": 24,
-      "url": "https://github.com/inyfinn/InyfiTV/releases/download/v2.0.60/InyfiTV.apk"
+      "url": "https://github.com/inyfinn/InyfiTV/releases/download/v2.0.61/InyfiTV.apk"
     }
   ],
   "changelog": [
+    {
+      "versionCode": 1099,
+      "versionName": "2.0.61",
+      "changes": "Zbyt wolne źródło: aplikacja sama otwiera zawieszoną listę odtwarzaczy strony i przełącza na inny."
+    },
     {
       "versionCode": 1098,
       "versionName": "v2.0.60",
