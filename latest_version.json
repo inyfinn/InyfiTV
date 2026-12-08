@@ -2,20 +2,25 @@
   "channels": [
     {
       "name": "release",
-      "latestVersionName": "v2.0.58",
-      "latestVersionCode": 1096,
+      "latestVersionName": "v2.0.59",
+      "latestVersionCode": 1097,
       "minAPI": 24,
-      "url": "https://github.com/inyfinn/InyfiTV/releases/download/v2.0.58/InyfiTV.apk"
+      "url": "https://github.com/inyfinn/InyfiTV/releases/download/v2.0.59/InyfiTV.apk"
     },
     {
       "name": "beta",
-      "latestVersionName": "v2.0.58",
-      "latestVersionCode": 1096,
+      "latestVersionName": "v2.0.59",
+      "latestVersionCode": 1097,
       "minAPI": 24,
-      "url": "https://github.com/inyfinn/InyfiTV/releases/download/v2.0.58/InyfiTV.apk"
+      "url": "https://github.com/inyfinn/InyfiTV/releases/download/v2.0.59/InyfiTV.apk"
     }
   ],
   "changelog": [
+    {
+      "versionCode": 1097,
+      "versionName": "v2.0.59",
+      "changes": "* Gdy serwer odcinka jest za wolny (film ładuje się co chwilę, a źródło wysyła mniej, niż film potrzebuje), aplikacja sama przełącza na inny odtwarzacz ze strony. Najpierw próbuje odtwarzacza tego samego tłumacza, potem pozostałych z listy strony, najwyżej 3 razy na odcinek. Na ekranie pojawia się komunikat „Źródło za wolne, przełączam na …”, a film wraca w tym samym miejscu.\n* Większy bufor: odtwarzacz trzyma w pamięci do 90 s filmu do przodu (wcześniej 50 s), a po zacięciu rusza dopiero z 15 s zapasu (wcześniej 5 s). Koniec z rytmem „5 s gra, 5 s ładuje”. Ostatnie 30 s zostaje w pamięci, więc krótkie cofnięcie gra od razu.\n* Odcinek zapisuje się na dysku: w tle pobiera się cały film (najpierw to, co przed Tobą, potem ostatnie 6 minut za Tobą, potem reszta), a po obejrzeniu do końca także następny odcinek. Przewijanie po pobranym fragmencie działa bez czekania na sieć. Przy małej ilości miejsca pobiera tyle, ile się zmieści.\n* Pobieranie w tle nigdy nie blokuje filmu: rusza dopiero, gdy odtwarzacz ma 45 s zapasu, i oddaje łącze, gdy zapas spada poniżej 25 s.\n* Analiza openingu (drugie pobieranie dźwięku) rusza dopiero przy 60 s zapasu, żeby nie zabierała łącza filmowi.\n* Przeglądarka na słabszych telewizorach (poniżej 3 GB pamięci): w tle żyje tylko jedna karta, przy otwarciu odtwarzacza karty w tle oddają pamięć, a pamięć podręczna stron większa niż 200 MB czyści się przy starcie.\n* Diagnostyka: lista odtwarzaczy strony, która się jeszcze wczytuje, nie zapycha już logu co 2 sekundy."
+    },
     {
       "versionCode": 1096,
       "versionName": "v2.0.58",
