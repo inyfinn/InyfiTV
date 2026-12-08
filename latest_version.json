@@ -2,20 +2,25 @@
   "channels": [
     {
       "name": "release",
-      "latestVersionName": "v2.0.59",
-      "latestVersionCode": 1097,
+      "latestVersionName": "v2.0.60",
+      "latestVersionCode": 1098,
       "minAPI": 24,
-      "url": "https://github.com/inyfinn/InyfiTV/releases/download/v2.0.59/InyfiTV.apk"
+      "url": "https://github.com/inyfinn/InyfiTV/releases/download/v2.0.60/InyfiTV.apk"
     },
     {
       "name": "beta",
-      "latestVersionName": "v2.0.59",
-      "latestVersionCode": 1097,
+      "latestVersionName": "v2.0.60",
+      "latestVersionCode": 1098,
       "minAPI": 24,
-      "url": "https://github.com/inyfinn/InyfiTV/releases/download/v2.0.59/InyfiTV.apk"
+      "url": "https://github.com/inyfinn/InyfiTV/releases/download/v2.0.60/InyfiTV.apk"
     }
   ],
   "changelog": [
+    {
+      "versionCode": 1098,
+      "versionName": "v2.0.60",
+      "changes": "* Naprawione zacinanie z 2.0.59: odtwarzacz w trakcie oglądania nie zapisuje już nic na dysk, tylko czyta to, co pobrało się w tle. Na telewizorze z prawie pełną pamięcią zapis na dysk hamował pobieranie filmu i obraz stawał co pół minuty. Teraz film ładuje się z pełną prędkością łącza, a cały odcinek dopobiera się w tle.\n* Pamięć odcinków na dysku zostawia telewizorowi zawsze co najmniej 1,3 GB (albo 25% pamięci) wolnego miejsca i zajmuje najwyżej połowę tego, co zostaje. Przy starcie aplikacja od razu zwalnia nadmiar, więc telewizor nie pokazuje już ostrzeżenia „Pamięć wewnętrzna jest prawie pełna”.\n* Jedno OK na obrazku Play wystarcza: gdy strona po ustawieniu kursora sama się przewinie, kursor wraca na Play, a OK naciśnięte w tej chwili klika w nowym miejscu. Następne OK w tym samym miejscu włącza odtwarzacz strony, nawet gdy kursor zdążył zniknąć."
+    },
     {
       "versionCode": 1097,
       "versionName": "v2.0.59",
