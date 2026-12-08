@@ -2,20 +2,25 @@
   "channels": [
     {
       "name": "release",
-      "latestVersionName": "v2.0.62",
-      "latestVersionCode": 1100,
+      "latestVersionName": "v2.0.63",
+      "latestVersionCode": 1101,
       "minAPI": 24,
-      "url": "https://github.com/inyfinn/InyfiTV/releases/download/v2.0.62/InyfiTV.apk"
+      "url": "https://github.com/inyfinn/InyfiTV/releases/download/v2.0.63/InyfiTV.apk"
     },
     {
       "name": "beta",
-      "latestVersionName": "v2.0.62",
-      "latestVersionCode": 1100,
+      "latestVersionName": "v2.0.63",
+      "latestVersionCode": 1101,
       "minAPI": 24,
-      "url": "https://github.com/inyfinn/InyfiTV/releases/download/v2.0.62/InyfiTV.apk"
+      "url": "https://github.com/inyfinn/InyfiTV/releases/download/v2.0.63/InyfiTV.apk"
     }
   ],
   "changelog": [
+    {
+      "versionCode": 1101,
+      "versionName": "2.0.63",
+      "changes": "Następny odcinek pobiera się w miejsce zwalniane przez kończący się odcinek."
+    },
     {
       "versionCode": 1100,
       "versionName": "2.0.62",
