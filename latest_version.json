@@ -2,20 +2,25 @@
   "channels": [
     {
       "name": "release",
-      "latestVersionName": "v2.0.61",
-      "latestVersionCode": 1099,
+      "latestVersionName": "v2.0.62",
+      "latestVersionCode": 1100,
       "minAPI": 24,
-      "url": "https://github.com/inyfinn/InyfiTV/releases/download/v2.0.61/InyfiTV.apk"
+      "url": "https://github.com/inyfinn/InyfiTV/releases/download/v2.0.62/InyfiTV.apk"
     },
     {
       "name": "beta",
-      "latestVersionName": "v2.0.61",
-      "latestVersionCode": 1099,
+      "latestVersionName": "v2.0.62",
+      "latestVersionCode": 1100,
       "minAPI": 24,
-      "url": "https://github.com/inyfinn/InyfiTV/releases/download/v2.0.61/InyfiTV.apk"
+      "url": "https://github.com/inyfinn/InyfiTV/releases/download/v2.0.62/InyfiTV.apk"
     }
   ],
   "changelog": [
+    {
+      "versionCode": 1100,
+      "versionName": "2.0.62",
+      "changes": "Pobieranie w tle trzyma okno przed odtwarzaniem, gdy film nie mieści się w pamięci odcinków."
+    },
     {
       "versionCode": 1099,
       "versionName": "2.0.61",
