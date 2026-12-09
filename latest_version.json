@@ -2,20 +2,25 @@
   "channels": [
     {
       "name": "release",
-      "latestVersionName": "v2.0.64",
-      "latestVersionCode": 1102,
+      "latestVersionName": "v2.0.65",
+      "latestVersionCode": 1103,
       "minAPI": 24,
-      "url": "https://github.com/inyfinn/InyfiTV/releases/download/v2.0.64/InyfiTV.apk"
+      "url": "https://github.com/inyfinn/InyfiTV/releases/download/v2.0.65/InyfiTV.apk"
     },
     {
       "name": "beta",
-      "latestVersionName": "v2.0.64",
-      "latestVersionCode": 1102,
+      "latestVersionName": "v2.0.65",
+      "latestVersionCode": 1103,
       "minAPI": 24,
-      "url": "https://github.com/inyfinn/InyfiTV/releases/download/v2.0.64/InyfiTV.apk"
+      "url": "https://github.com/inyfinn/InyfiTV/releases/download/v2.0.65/InyfiTV.apk"
     }
   ],
   "changelog": [
+    {
+      "versionCode": 1103,
+      "versionName": "2.0.65",
+      "changes": "Karta „Oglądaj dalej”: numer odcinka obok „Wznów”, lewo i prawo wybierają wcześniejszy odcinek (ogladajanime.pl)."
+    },
     {
       "versionCode": 1102,
       "versionName": "2.0.64",
