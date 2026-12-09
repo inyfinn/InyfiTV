@@ -2,20 +2,25 @@
   "channels": [
     {
       "name": "release",
-      "latestVersionName": "v2.0.63",
-      "latestVersionCode": 1101,
+      "latestVersionName": "v2.0.64",
+      "latestVersionCode": 1102,
       "minAPI": 24,
-      "url": "https://github.com/inyfinn/InyfiTV/releases/download/v2.0.63/InyfiTV.apk"
+      "url": "https://github.com/inyfinn/InyfiTV/releases/download/v2.0.64/InyfiTV.apk"
     },
     {
       "name": "beta",
-      "latestVersionName": "v2.0.63",
-      "latestVersionCode": 1101,
+      "latestVersionName": "v2.0.64",
+      "latestVersionCode": 1102,
       "minAPI": 24,
-      "url": "https://github.com/inyfinn/InyfiTV/releases/download/v2.0.63/InyfiTV.apk"
+      "url": "https://github.com/inyfinn/InyfiTV/releases/download/v2.0.64/InyfiTV.apk"
     }
   ],
   "changelog": [
+    {
+      "versionCode": 1102,
+      "versionName": "2.0.64",
+      "changes": "Miniatury kart z ogladajanime i naszeanime w pełnej jakości zamiast małego podglądu."
+    },
     {
       "versionCode": 1101,
       "versionName": "2.0.63",
