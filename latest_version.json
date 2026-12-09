@@ -2,20 +2,25 @@
   "channels": [
     {
       "name": "release",
-      "latestVersionName": "v2.0.66",
-      "latestVersionCode": 1104,
+      "latestVersionName": "v2.0.67",
+      "latestVersionCode": 1105,
       "minAPI": 24,
-      "url": "https://github.com/inyfinn/InyfiTV/releases/download/v2.0.66/InyfiTV.apk"
+      "url": "https://github.com/inyfinn/InyfiTV/releases/download/v2.0.67/InyfiTV.apk"
     },
     {
       "name": "beta",
-      "latestVersionName": "v2.0.66",
-      "latestVersionCode": 1104,
+      "latestVersionName": "v2.0.67",
+      "latestVersionCode": 1105,
       "minAPI": 24,
-      "url": "https://github.com/inyfinn/InyfiTV/releases/download/v2.0.66/InyfiTV.apk"
+      "url": "https://github.com/inyfinn/InyfiTV/releases/download/v2.0.67/InyfiTV.apk"
     }
   ],
   "changelog": [
+    {
+      "versionCode": 1105,
+      "versionName": "2.0.67",
+      "changes": "Karta „Oglądaj dalej”: strzałki przełączają serial, tło karty pokazuje klatkę wybranego odcinka."
+    },
     {
       "versionCode": 1104,
       "versionName": "2.0.66",
