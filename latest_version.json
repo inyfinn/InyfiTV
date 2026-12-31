@@ -2,20 +2,25 @@
   "channels": [
     {
       "name": "release",
-      "latestVersionName": "v2.0.70",
-      "latestVersionCode": 1108,
+      "latestVersionName": "v2.0.71",
+      "latestVersionCode": 1109,
       "minAPI": 24,
-      "url": "https://github.com/inyfinn/InyfiTV/releases/download/v2.0.70/InyfiTV.apk"
+      "url": "https://github.com/inyfinn/InyfiTV/releases/download/v2.0.71/InyfiTV.apk"
     },
     {
       "name": "beta",
-      "latestVersionName": "v2.0.70",
-      "latestVersionCode": 1108,
+      "latestVersionName": "v2.0.71",
+      "latestVersionCode": 1109,
       "minAPI": 24,
-      "url": "https://github.com/inyfinn/InyfiTV/releases/download/v2.0.70/InyfiTV.apk"
+      "url": "https://github.com/inyfinn/InyfiTV/releases/download/v2.0.71/InyfiTV.apk"
     }
   ],
   "changelog": [
+    {
+      "versionCode": 1109,
+      "versionName": "2.0.71",
+      "changes": "* Manga ma dwa główne przyciski „Czytaj dalej” i „Rozdziały”. Pomoc z ikonami znajdziesz w menu ⋮, bibliotece i ustawieniach czytania.\n* Zaloguj się do Synology bez wpisywania adresu. Opcja „To moje urządzenie” utrzymuje dostęp do wylogowania lub cofnięcia uprawnień.\n* Podczas czytania aplikacja pobiera bieżący rozdział, 5 poprzednich i 15 kolejnych. Pobieranie może korzystać z danych komórkowych.\n* Bufor wygasa po 7 dniach bez użycia. Ręczne pobrania zostają. Możesz też dodać publiczny folder FTP z dostępem anonimowym.\n* Pobieranie z Comik i KOMA robi przerwy między żądaniami i po odpowiedziach 404, 429 lub 503. Niekompletne rozdziały nie są oznaczane jako gotowe."
+    },
     {
       "versionCode": 1108,
       "versionName": "2.0.70",
