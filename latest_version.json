@@ -2,20 +2,25 @@
   "channels": [
     {
       "name": "release",
-      "latestVersionName": "v2.0.67",
-      "latestVersionCode": 1105,
+      "latestVersionName": "v2.0.68",
+      "latestVersionCode": 1106,
       "minAPI": 24,
-      "url": "https://github.com/inyfinn/InyfiTV/releases/download/v2.0.67/InyfiTV.apk"
+      "url": "https://github.com/inyfinn/InyfiTV/releases/download/v2.0.68/InyfiTV.apk"
     },
     {
       "name": "beta",
-      "latestVersionName": "v2.0.67",
-      "latestVersionCode": 1105,
+      "latestVersionName": "v2.0.68",
+      "latestVersionCode": 1106,
       "minAPI": 24,
-      "url": "https://github.com/inyfinn/InyfiTV/releases/download/v2.0.67/InyfiTV.apk"
+      "url": "https://github.com/inyfinn/InyfiTV/releases/download/v2.0.68/InyfiTV.apk"
     }
   ],
   "changelog": [
+    {
+      "versionCode": 1106,
+      "versionName": "2.0.68",
+      "changes": "Manga obok Przeglądarki i Anime. Duża okładka, rozdziały pod „Pokaż więcej”, zakładki i wznawianie. Stuknij dwa razy, by przybliżyć kadr. W filmie użyj środka ekranu, boki nadal przewijają o 10 s. Poprawione rozpoznawanie openingów i endingów."
+    },
     {
       "versionCode": 1105,
       "versionName": "2.0.67",
