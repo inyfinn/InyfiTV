@@ -2,20 +2,25 @@
   "channels": [
     {
       "name": "release",
-      "latestVersionName": "v2.0.69",
-      "latestVersionCode": 1107,
+      "latestVersionName": "v2.0.70",
+      "latestVersionCode": 1108,
       "minAPI": 24,
-      "url": "https://github.com/inyfinn/InyfiTV/releases/download/v2.0.69/InyfiTV.apk"
+      "url": "https://github.com/inyfinn/InyfiTV/releases/download/v2.0.70/InyfiTV.apk"
     },
     {
       "name": "beta",
-      "latestVersionName": "v2.0.69",
-      "latestVersionCode": 1107,
+      "latestVersionName": "v2.0.70",
+      "latestVersionCode": 1108,
       "minAPI": 24,
-      "url": "https://github.com/inyfinn/InyfiTV/releases/download/v2.0.69/InyfiTV.apk"
+      "url": "https://github.com/inyfinn/InyfiTV/releases/download/v2.0.70/InyfiTV.apk"
     }
   ],
   "changelog": [
+    {
+      "versionCode": 1108,
+      "versionName": "2.0.70",
+      "changes": "* Manga łączy foldery urządzenia, Synology i linki do serii. Dotknij źródła lub oznaczenia +1 / +2, żeby wybrać kopię.\n* Dodaj folder z rozpakowanymi planszami JPG, PNG i WebP. Do pobierania wskaż folder Manga w Pobranych. Pliki są układane według serii, rozdziału i języka.\n* Dodaj mangę wyszukuje tytuły w Comik i przyjmuje linki Comik oraz KOMA Scans. Dostępność pobierania zależy od źródła.\n* Własne logowanie InyfiTV do prywatnego Synology, obsługa kodu 2FA i zapamiętywanie urządzenia. Można przesłać rozdział, pobrać go lub zlecić polską nakładkę.\n* Paski czytnika znikają podczas czytania. Cofnij się o 50 px lub przytrzymaj dolną połowę planszy, by pokazać przyciski Poprzedni, Rozdziały i Następny.\n* Przytrzymaj jeden palec przez 3 sekundy, aby włączyć automatyczne przewijanie. Dotknij ponownie, by je zatrzymać.\n* Przytrzymaj miniaturę rozdziału, aby obejrzeć podgląd od 15% bez zmiany postępu. Po powrocie lista zachowa miejsce, wyszukiwanie i sortowanie.\n* PL* i EN przełączysz w prawym górnym rogu. Dwa palce przytrzymane przez sekundę na tłumaczeniu PL* pokażą oryginał do chwili puszczenia.\n* Pod ostatnio czytaną mangą zobaczysz okładki pozostałych serii. Dotknięcie okładki otwiera listę rozdziałów."
+    },
     {
       "versionCode": 1107,
       "versionName": "2.0.69",
