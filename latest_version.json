@@ -2,20 +2,25 @@
   "channels": [
     {
       "name": "release",
-      "latestVersionName": "v2.0.71",
-      "latestVersionCode": 1109,
+      "latestVersionName": "v2.0.72",
+      "latestVersionCode": 1110,
       "minAPI": 24,
-      "url": "https://github.com/inyfinn/InyfiTV/releases/download/v2.0.71/InyfiTV.apk"
+      "url": "https://github.com/inyfinn/InyfiTV/releases/download/v2.0.72/InyfiTV.apk"
     },
     {
       "name": "beta",
-      "latestVersionName": "v2.0.71",
-      "latestVersionCode": 1109,
+      "latestVersionName": "v2.0.72",
+      "latestVersionCode": 1110,
       "minAPI": 24,
-      "url": "https://github.com/inyfinn/InyfiTV/releases/download/v2.0.71/InyfiTV.apk"
+      "url": "https://github.com/inyfinn/InyfiTV/releases/download/v2.0.72/InyfiTV.apk"
     }
   ],
   "changelog": [
+    {
+      "versionCode": 1110,
+      "versionName": "2.0.72",
+      "changes": "* Manga ma jedno pole na tytuł, opis albo link. Przełącznik AI, wyniki, próbki i dodawanie serii działają wewnątrz aplikacji.\n* Katalogi MangaDex, Comik i AniList. Wyszukiwanie podobnych serii z lokalnym modelem na Synology.\n* Przełączniki pozwalają zachować całą serię lub wybrany rozdział. Kosz i archiwum pozwalają cofnąć usunięcie przez 7 dni.\n* W menu Zadania sprawdzisz postęp importu i kolejkę tłumaczenia na polski. W sekcji Offline zobaczysz zajęte miejsce i wyczyścisz bufor.\n* Przytrzymaj planszę przez 3 sekundy. Wskaźnik pokazuje uruchamianie, potem czytnik zwalnia do 5% na 7 sekund po każdym ekranie.\n* Nowy panel logowania, obsługa lupki na klawiaturze i czytelniejsze przyciski na telefonach.\n* Rozwiń opis pokazuje polski tekst i pozwala wrócić do oryginału. Znajdź podobne korzysta z kategorii i rekomendacji. W Zadaniach możesz wybrać Dopytaj po odpowiedzi GPT.\n* Bez logowania możesz wyszukać tytuł w Comik i zapisać go lokalnie. Dotknij + na kafelku. Zapis zmienisz w Seria → Dostępność. Konto Synology i publiczne FTP znajdziesz w menu Integracje."
+    },
     {
       "versionCode": 1109,
       "versionName": "2.0.71",
