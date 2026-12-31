@@ -2,20 +2,25 @@
   "channels": [
     {
       "name": "release",
-      "latestVersionName": "v2.0.74",
-      "latestVersionCode": 1112,
+      "latestVersionName": "v2.0.75",
+      "latestVersionCode": 1113,
       "minAPI": 24,
-      "url": "https://github.com/inyfinn/InyfiTV/releases/download/v2.0.74/InyfiTV.apk"
+      "url": "https://github.com/inyfinn/InyfiTV/releases/download/v2.0.75/InyfiTV.apk"
     },
     {
       "name": "beta",
-      "latestVersionName": "v2.0.74",
-      "latestVersionCode": 1112,
+      "latestVersionName": "v2.0.75",
+      "latestVersionCode": 1113,
       "minAPI": 24,
-      "url": "https://github.com/inyfinn/InyfiTV/releases/download/v2.0.74/InyfiTV.apk"
+      "url": "https://github.com/inyfinn/InyfiTV/releases/download/v2.0.75/InyfiTV.apk"
     }
   ],
   "changelog": [
+    {
+      "versionCode": 1113,
+      "versionName": "2.0.75",
+      "changes": "* Na telefonie hamburger rozwija trzy tryby w miejscu wyszukiwarki. Lupa przywraca wyszukiwanie. Na dużym ekranie wybór pozostaje widoczny.\n* Koło zębate otwiera Ustawienia. Przełącznik „Szukaj z AI” jest wspólny dla przeglądarki, anime i mangi. Włączenie nie wysyła automatycznie pytań do ChatGPT.\n* Większy kafel „Czytaj dalej” ma gradient dopasowany do wysokości podpisu i długiego tytułu.\n* Angielski zostaje w aplikacji. W Ustawieniach → Języki pobierzesz francuski, włoski, ukraiński, niemiecki, hiszpański, portugalski, rosyjski, japoński, koreański i chiński uproszczony. Tłumaczenie odbywa się na urządzeniu.\n* Gdy przeglądarka udostępnia gotową parę językową, możesz pobrać tylko OCR. Pozostałe pakiety korzystają z angielskiego jako języka pośredniego.\n* Po siedmiu dniach bez użycia przy otwarciu lub powrocie do aplikacji usuwamy wyłącznie dodatkowy pakiet. Możesz go też usunąć ręcznie.\n* W tłumaczu PL≈ dotknij „Popraw przekład” i „Zapamiętaj w tej serii”. Słownik działa dla całych zwrotów. Sąsiednie wypowiedzi pomagają rozpoznać wybrane terminy, np. „party” w grze lub na urodzinach. GPT z pełnym kontekstem nadal jest dostępny na połączonym Synology."
+    },
     {
       "versionCode": 1112,
       "versionName": "2.0.74",
