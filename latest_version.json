@@ -2,20 +2,25 @@
   "channels": [
     {
       "name": "release",
-      "latestVersionName": "v2.0.77",
-      "latestVersionCode": 1115,
+      "latestVersionName": "v2.0.78",
+      "latestVersionCode": 1116,
       "minAPI": 24,
-      "url": "https://github.com/inyfinn/InyfiTV/releases/download/v2.0.77/InyfiTV.apk"
+      "url": "https://github.com/inyfinn/InyfiTV/releases/download/v2.0.78/InyfiTV.apk"
     },
     {
       "name": "beta",
-      "latestVersionName": "v2.0.77",
-      "latestVersionCode": 1115,
+      "latestVersionName": "v2.0.78",
+      "latestVersionCode": 1116,
       "minAPI": 24,
-      "url": "https://github.com/inyfinn/InyfiTV/releases/download/v2.0.77/InyfiTV.apk"
+      "url": "https://github.com/inyfinn/InyfiTV/releases/download/v2.0.78/InyfiTV.apk"
     }
   ],
   "changelog": [
+    {
+      "versionCode": 1116,
+      "versionName": "2.0.78",
+      "changes": "* Nowe 100% w czytniku PL* odpowiada poprzedniemu maksimum 150%. Punkt domyślny jest na 40% długości suwaka. Zakres regulacji to 60–160%.\n* Przy większych ustawieniach czytnik dopasowuje litery i odstępy do dymku. Wykorzystuje dodatkowe białe miejsce, jeśli jest dostępne. W ciasnych dymkach wzrost jest mniejszy.\n* Na większym ustawieniu rośnie też tekst w widoku „Duży tekst”. Wybór rozmiaru zapisuje się na urządzeniu."
+    },
     {
       "versionCode": 1115,
       "versionName": "2.0.77",
