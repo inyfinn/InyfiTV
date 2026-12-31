@@ -2,20 +2,25 @@
   "channels": [
     {
       "name": "release",
-      "latestVersionName": "v2.0.76",
-      "latestVersionCode": 1114,
+      "latestVersionName": "v2.0.77",
+      "latestVersionCode": 1115,
       "minAPI": 24,
-      "url": "https://github.com/inyfinn/InyfiTV/releases/download/v2.0.76/InyfiTV.apk"
+      "url": "https://github.com/inyfinn/InyfiTV/releases/download/v2.0.77/InyfiTV.apk"
     },
     {
       "name": "beta",
-      "latestVersionName": "v2.0.76",
-      "latestVersionCode": 1114,
+      "latestVersionName": "v2.0.77",
+      "latestVersionCode": 1115,
       "minAPI": 24,
-      "url": "https://github.com/inyfinn/InyfiTV/releases/download/v2.0.76/InyfiTV.apk"
+      "url": "https://github.com/inyfinn/InyfiTV/releases/download/v2.0.77/InyfiTV.apk"
     }
   ],
   "changelog": [
+    {
+      "versionCode": 1115,
+      "versionName": "2.0.77",
+      "changes": "* Suwak w ustawieniach czytnika od razu zmienia tekst w dymkach PL* na otwartej planszy. Podczas przeciągania reszta panelu znika. Przyciski A− i A+ zmieniają rozmiar co 5 punktów procentowych.\n* Czytaj dalej pamięta pozycję automatycznie. Zakładki znajdziesz w ustawieniach czytnika, gdy zechcesz zachować dodatkową scenę. Długość skoku po stuknięciu ustawisz osobno w Przewijaniu.\n* Rozdział z polską wersją nie proponuje drugiego przekładu na urządzeniu. Rozwiń informację o języku, by sprawdzić źródło tłumaczenia, jeśli zostało zapisane."
+    },
     {
       "versionCode": 1114,
       "versionName": "2.0.76",
