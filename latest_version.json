@@ -2,20 +2,25 @@
   "channels": [
     {
       "name": "release",
-      "latestVersionName": "v2.0.68",
-      "latestVersionCode": 1106,
+      "latestVersionName": "v2.0.69",
+      "latestVersionCode": 1107,
       "minAPI": 24,
-      "url": "https://github.com/inyfinn/InyfiTV/releases/download/v2.0.68/InyfiTV.apk"
+      "url": "https://github.com/inyfinn/InyfiTV/releases/download/v2.0.69/InyfiTV.apk"
     },
     {
       "name": "beta",
-      "latestVersionName": "v2.0.68",
-      "latestVersionCode": 1106,
+      "latestVersionName": "v2.0.69",
+      "latestVersionCode": 1107,
       "minAPI": 24,
-      "url": "https://github.com/inyfinn/InyfiTV/releases/download/v2.0.68/InyfiTV.apk"
+      "url": "https://github.com/inyfinn/InyfiTV/releases/download/v2.0.69/InyfiTV.apk"
     }
   ],
   "changelog": [
+    {
+      "versionCode": 1107,
+      "versionName": "2.0.69",
+      "changes": "* Aktualizacje na kanale release sprawdzają plik przy APK oraz zapasowo publiczny wykaz wersji. Ustawienia odświeżają wynik. Po błędzie połączenia pokazują możliwość ponowienia.\n* Przycisk „Następny” korzysta z przygotowanego odcinka. Aplikacja odświeża wygasłe adresy i odrzuca spóźnione odpowiedzi z poprzedniego seansu.\n* Pobieranie w tle uwzględnia bieżącą pozycję od początku odtwarzania i fragmenty już w buforze. Po przejściowym błędzie serwera ponawia pobieranie.\n* Rozpoznawanie openingów i endingów ponownie wykorzystuje pamięć przy porównywaniu dźwięku. Wzorzec zaznaczony ręcznie może zostać sprawdzony wcześniej.\n* Manga łączy rozdziały tej samej serii w jednym spisie. PL* oznacza przełączaną polską nakładkę na angielskim oryginale. Poprawiono też kontrast tekstu poza dymkami."
+    },
     {
       "versionCode": 1106,
       "versionName": "2.0.68",
