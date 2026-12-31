@@ -2,20 +2,25 @@
   "channels": [
     {
       "name": "release",
-      "latestVersionName": "v2.0.72",
-      "latestVersionCode": 1110,
+      "latestVersionName": "v2.0.73",
+      "latestVersionCode": 1111,
       "minAPI": 24,
-      "url": "https://github.com/inyfinn/InyfiTV/releases/download/v2.0.72/InyfiTV.apk"
+      "url": "https://github.com/inyfinn/InyfiTV/releases/download/v2.0.73/InyfiTV.apk"
     },
     {
       "name": "beta",
-      "latestVersionName": "v2.0.72",
-      "latestVersionCode": 1110,
+      "latestVersionName": "v2.0.73",
+      "latestVersionCode": 1111,
       "minAPI": 24,
-      "url": "https://github.com/inyfinn/InyfiTV/releases/download/v2.0.72/InyfiTV.apk"
+      "url": "https://github.com/inyfinn/InyfiTV/releases/download/v2.0.73/InyfiTV.apk"
     }
   ],
   "changelog": [
+    {
+      "versionCode": 1111,
+      "versionName": "2.0.73",
+      "changes": "* Krótkie dotknięcie i przesuwanie planszy nie pokazują odliczania. Wskaźnik pojawia się po sekundzie, a przewijanie rusza po trzech.\n* Zadania grupują oczekujące rozdziały według serii i pokazują ich kolejność. Możesz rozwinąć szczegóły i zmienić ustawienia serii.\n* Tekst w nakładkach PL* dopasowuje się do miejsca w dymku. W ustawieniach czytnika możesz powiększyć polski tekst widoczny na ekranie.\n* Dymki PL* obsługują elipsy i liternictwo komiksowe z polskimi znakami. Oryginał pozostaje dostępny po przełączeniu języka.\n* Suwak w czytniku reguluje tekst PL* od 80 do 150% z dopasowaniem do brzegów dymku.\n* Tłumacz EN → PL na urządzeniu odczytuje obrazy i pokazuje duży tekst. Możesz poprawić oryginał. Pakiet jest w aplikacji.\n* W Integracjach połącz ChatGPT z Synology, aby zlecać przekład zaraz po pobraniu. Zadania pokazują tryb i postęp. Dotknij wyjaśnień, by sprawdzić, co robi aplikacja.\n* Wyszukiwarka rozpoznaje zmienioną kolejność wyrazów i drobne literówki w tytułach."
+    },
     {
       "versionCode": 1110,
       "versionName": "2.0.72",
