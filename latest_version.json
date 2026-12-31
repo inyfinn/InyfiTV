@@ -2,20 +2,25 @@
   "channels": [
     {
       "name": "release",
-      "latestVersionName": "v2.0.73",
-      "latestVersionCode": 1111,
+      "latestVersionName": "v2.0.74",
+      "latestVersionCode": 1112,
       "minAPI": 24,
-      "url": "https://github.com/inyfinn/InyfiTV/releases/download/v2.0.73/InyfiTV.apk"
+      "url": "https://github.com/inyfinn/InyfiTV/releases/download/v2.0.74/InyfiTV.apk"
     },
     {
       "name": "beta",
-      "latestVersionName": "v2.0.73",
-      "latestVersionCode": 1111,
+      "latestVersionName": "v2.0.74",
+      "latestVersionCode": 1112,
       "minAPI": 24,
-      "url": "https://github.com/inyfinn/InyfiTV/releases/download/v2.0.73/InyfiTV.apk"
+      "url": "https://github.com/inyfinn/InyfiTV/releases/download/v2.0.74/InyfiTV.apk"
     }
   ],
   "changelog": [
+    {
+      "versionCode": 1112,
+      "versionName": "2.0.74",
+      "changes": "* Synology uruchamia przekład po pobraniu rozdziału. Wybierz Manga → ⋮ → Integracje, połącz ChatGPT i zaznacz „Tłumacz na polski” w Dostępności serii.\n* W Zadaniach sprawdzisz połączenie, postęp i orientacyjny czas do końca rozdziału po pierwszej partii plansz. Możesz ponowić nieudany przekład.\n* „Zapytaj GPT”, „Dopytaj” i przekład opisów działają przez połączone konto na Synology. Nie trzeba czekać na uruchomienie czatu.\n* Bez połączonego GPT aplikacja może automatycznie odczytać zapisaną planszę EN. Dotknij PL≈, by przeczytać tekst po polsku na urządzeniu."
+    },
     {
       "versionCode": 1111,
       "versionName": "2.0.73",
