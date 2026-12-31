@@ -2,20 +2,25 @@
   "channels": [
     {
       "name": "release",
-      "latestVersionName": "v2.0.75",
-      "latestVersionCode": 1113,
+      "latestVersionName": "v2.0.76",
+      "latestVersionCode": 1114,
       "minAPI": 24,
-      "url": "https://github.com/inyfinn/InyfiTV/releases/download/v2.0.75/InyfiTV.apk"
+      "url": "https://github.com/inyfinn/InyfiTV/releases/download/v2.0.76/InyfiTV.apk"
     },
     {
       "name": "beta",
-      "latestVersionName": "v2.0.75",
-      "latestVersionCode": 1113,
+      "latestVersionName": "v2.0.76",
+      "latestVersionCode": 1114,
       "minAPI": 24,
-      "url": "https://github.com/inyfinn/InyfiTV/releases/download/v2.0.75/InyfiTV.apk"
+      "url": "https://github.com/inyfinn/InyfiTV/releases/download/v2.0.76/InyfiTV.apk"
     }
   ],
   "changelog": [
+    {
+      "versionCode": 1114,
+      "versionName": "2.0.76",
+      "changes": "* Czytnik ma Odśwież w górnym pasku. Po przeładowaniu wraca do zapisanego miejsca. Nowy domyślny rozmiar napisów PL* to 115%. Ręczne ustawienia pozostają bez zmian.\n* Wyszukiwarka proponuje korekty i pamięta ostatnie wyszukiwania na urządzeniu. W szczegółach możesz zobaczyć inne tytuły tej samej serii, jeśli źródło je podało.\n* Biblioteka i lupa są na jednym pasku. Kafel serii ma mocniejsze przyciemnienie, skróty pod nim zajmują mniej miejsca, a przyciski Opis, Podobne i Dodaj są razem.\n* Osobne wyniki katalogów i GPT. Widać, kiedy GPT sprawdza źródła, i można ponowić jedno nieudane pytanie. Poprawiono wyszukiwanie na serwerze.\n* Wybór rozdziału zmienia podgląd i język. Przed zapisem widać dokładny zakres dostępnych numerów oraz miejsca pobrania. Wybór wszystkich obejmuje bieżącą listę danego źródła."
+    },
     {
       "versionCode": 1113,
       "versionName": "2.0.75",
