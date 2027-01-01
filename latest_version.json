@@ -2,20 +2,25 @@
   "channels": [
     {
       "name": "release",
-      "latestVersionName": "v2.0.81",
-      "latestVersionCode": 1119,
+      "latestVersionName": "v2.0.82",
+      "latestVersionCode": 1120,
       "minAPI": 24,
-      "url": "https://github.com/inyfinn/InyfiTV/releases/download/v2.0.81/InyfiTV.apk"
+      "url": "https://github.com/inyfinn/InyfiTV/releases/download/v2.0.82/InyfiTV.apk"
     },
     {
       "name": "beta",
-      "latestVersionName": "v2.0.81",
-      "latestVersionCode": 1119,
+      "latestVersionName": "v2.0.82",
+      "latestVersionCode": 1120,
       "minAPI": 24,
-      "url": "https://github.com/inyfinn/InyfiTV/releases/download/v2.0.81/InyfiTV.apk"
+      "url": "https://github.com/inyfinn/InyfiTV/releases/download/v2.0.82/InyfiTV.apk"
     }
   ],
   "changelog": [
+    {
+      "versionCode": 1120,
+      "versionName": "2.0.82",
+      "changes": "* Księżyc w górnym pasku i w czytniku otwiera suwak przyciemnienia. Przy 0% filtr znika. Przy 100% pozostaje 15% jasności obrazu. Ustawienie zostaje na urządzeniu.\n* Przy języku widać postęp tłumaczenia rozdziału. Czytaj i przewijaj podczas pracy. Polskie dymki pojawiają się na planszach. Offline zaczyna od widocznej planszy i wymaga otwartego rozdziału. GPT udostępnia sprawdzone partie z Synology."
+    },
     {
       "versionCode": 1119,
       "versionName": "2.0.81",
