@@ -2,20 +2,25 @@
   "channels": [
     {
       "name": "release",
-      "latestVersionName": "v2.0.82",
-      "latestVersionCode": 1120,
+      "latestVersionName": "v2.0.83",
+      "latestVersionCode": 1121,
       "minAPI": 24,
-      "url": "https://github.com/inyfinn/InyfiTV/releases/download/v2.0.82/InyfiTV.apk"
+      "url": "https://github.com/inyfinn/InyfiTV/releases/download/v2.0.83/InyfiTV.apk"
     },
     {
       "name": "beta",
-      "latestVersionName": "v2.0.82",
-      "latestVersionCode": 1120,
+      "latestVersionName": "v2.0.83",
+      "latestVersionCode": 1121,
       "minAPI": 24,
-      "url": "https://github.com/inyfinn/InyfiTV/releases/download/v2.0.82/InyfiTV.apk"
+      "url": "https://github.com/inyfinn/InyfiTV/releases/download/v2.0.83/InyfiTV.apk"
     }
   ],
   "changelog": [
+    {
+      "versionCode": 1121,
+      "versionName": "2.0.83",
+      "changes": "* Android przeszukuje katalogi bez logowania do Synology. Przytrzymaj wynik, by skopiować tytuł lub dodać serię. Wstecz zamyka najpierw powiększenie.\n* Wybierz przekład na urządzeniu, sprzętowo na Synology, przez GPT lub Claude. Serwer i konta są opcjonalne. Przytrzymaj opcję urządzenia, aby wybrać pakiety językowe.\n* Podczas czytania śledź postęp przy języku. Zapis offline wybierasz osobno. Połączenie z własnym serwerem wymaga usługi InyfiTV."
+    },
     {
       "versionCode": 1120,
       "versionName": "2.0.82",
