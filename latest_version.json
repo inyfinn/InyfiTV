@@ -2,20 +2,25 @@
   "channels": [
     {
       "name": "release",
-      "latestVersionName": "v2.0.83",
-      "latestVersionCode": 1121,
+      "latestVersionName": "v2.0.84",
+      "latestVersionCode": 1122,
       "minAPI": 24,
-      "url": "https://github.com/inyfinn/InyfiTV/releases/download/v2.0.83/InyfiTV.apk"
+      "url": "https://github.com/inyfinn/InyfiTV/releases/download/v2.0.84/InyfiTV.apk"
     },
     {
       "name": "beta",
-      "latestVersionName": "v2.0.83",
-      "latestVersionCode": 1121,
+      "latestVersionName": "v2.0.84",
+      "latestVersionCode": 1122,
       "minAPI": 24,
-      "url": "https://github.com/inyfinn/InyfiTV/releases/download/v2.0.83/InyfiTV.apk"
+      "url": "https://github.com/inyfinn/InyfiTV/releases/download/v2.0.84/InyfiTV.apk"
     }
   ],
   "changelog": [
+    {
+      "versionCode": 1122,
+      "versionName": "2.0.84",
+      "changes": "* Wpisz tytuł raz. Aplikacja przeszukuje na urządzeniu indeks wydań z 35 serwisów. Dotknij wyniku, aby otworzyć serię u wydawcy. Dostęp do rozdziałów zależy od serwisu.\n* 16 gatunków w odkrywaniu. Wstecz najpierw pokazuje ukryte sterowanie, potem zamyka czytnik.\n* W Integracjach dodano obsługę własnej bramki GPT i Claude bez Synology. Tryb MCP wymaga osobnego podłączenia serwera do czatu. Automatyczny przekład przez API może wiązać się z opłatami."
+    },
     {
       "versionCode": 1121,
       "versionName": "2.0.83",
