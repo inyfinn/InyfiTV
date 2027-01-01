@@ -2,20 +2,25 @@
   "channels": [
     {
       "name": "release",
-      "latestVersionName": "v2.0.80",
-      "latestVersionCode": 1118,
+      "latestVersionName": "v2.0.81",
+      "latestVersionCode": 1119,
       "minAPI": 24,
-      "url": "https://github.com/inyfinn/InyfiTV/releases/download/v2.0.80/InyfiTV.apk"
+      "url": "https://github.com/inyfinn/InyfiTV/releases/download/v2.0.81/InyfiTV.apk"
     },
     {
       "name": "beta",
-      "latestVersionName": "v2.0.80",
-      "latestVersionCode": 1118,
+      "latestVersionName": "v2.0.81",
+      "latestVersionCode": 1119,
       "minAPI": 24,
-      "url": "https://github.com/inyfinn/InyfiTV/releases/download/v2.0.80/InyfiTV.apk"
+      "url": "https://github.com/inyfinn/InyfiTV/releases/download/v2.0.81/InyfiTV.apk"
     }
   ],
   "changelog": [
+    {
+      "versionCode": 1119,
+      "versionName": "2.0.81",
+      "changes": "* W bibliotece otwórz ⋮ obok Rozdziałów. Wybierz rozdział i sposób tłumaczenia. Gotowy przekład jest wyszarzony. Obie metody znajdziesz też przy dodawaniu serii i w czytniku.\n* Offline umieszcza polski tekst w dymkach na planszy. Dotknij „PL offline”, aby porównać z oryginałem. GPT na Synology przygotowuje przekład z kontekstem i zapisuje go w bibliotece.\n* Widok online wykorzystuje dostępne plansze do podglądu. Możesz zacząć czytać przed pobraniem całego rozdziału."
+    },
     {
       "versionCode": 1118,
       "versionName": "2.0.80",
