@@ -2,20 +2,25 @@
   "channels": [
     {
       "name": "release",
-      "latestVersionName": "v2.0.78",
-      "latestVersionCode": 1116,
+      "latestVersionName": "v2.0.79",
+      "latestVersionCode": 1117,
       "minAPI": 24,
-      "url": "https://github.com/inyfinn/InyfiTV/releases/download/v2.0.78/InyfiTV.apk"
+      "url": "https://github.com/inyfinn/InyfiTV/releases/download/v2.0.79/InyfiTV.apk"
     },
     {
       "name": "beta",
-      "latestVersionName": "v2.0.78",
-      "latestVersionCode": 1116,
+      "latestVersionName": "v2.0.79",
+      "latestVersionCode": 1117,
       "minAPI": 24,
-      "url": "https://github.com/inyfinn/InyfiTV/releases/download/v2.0.78/InyfiTV.apk"
+      "url": "https://github.com/inyfinn/InyfiTV/releases/download/v2.0.79/InyfiTV.apk"
     }
   ],
   "changelog": [
+    {
+      "versionCode": 1117,
+      "versionName": "2.0.79",
+      "changes": "* 40% na wskaźniku odpowiada poprzedniemu maksimum. Ustaw 80%, aby podwoić rozmiar liter względem 40%, lub 100%, aby powiększyć je 2,5 raza.\n* Dotknij liczby obok suwaka i wpisz własny rozmiar od 1 do 200%. Zmiana jest widoczna od razu. Domyślne przywraca 40%.\n* Przy dużym tekście czytnik przenosi słowa do kolejnych wierszy i rozszerza tło. Powiększony tekst może zakryć ilustrację. Przytrzymaj dwa palce na planszy przez sekundę, aby podejrzeć oryginał."
+    },
     {
       "versionCode": 1116,
       "versionName": "2.0.78",
