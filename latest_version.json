@@ -2,20 +2,25 @@
   "channels": [
     {
       "name": "release",
-      "latestVersionName": "v2.0.84",
-      "latestVersionCode": 1122,
+      "latestVersionName": "v2.0.85",
+      "latestVersionCode": 1123,
       "minAPI": 24,
-      "url": "https://github.com/inyfinn/InyfiTV/releases/download/v2.0.84/InyfiTV.apk"
+      "url": "https://github.com/inyfinn/InyfiTV/releases/download/v2.0.85/InyfiTV.apk"
     },
     {
       "name": "beta",
-      "latestVersionName": "v2.0.84",
-      "latestVersionCode": 1122,
+      "latestVersionName": "v2.0.85",
+      "latestVersionCode": 1123,
       "minAPI": 24,
-      "url": "https://github.com/inyfinn/InyfiTV/releases/download/v2.0.84/InyfiTV.apk"
+      "url": "https://github.com/inyfinn/InyfiTV/releases/download/v2.0.85/InyfiTV.apk"
     }
   ],
   "changelog": [
+    {
+      "versionCode": 1123,
+      "versionName": "2.0.85",
+      "changes": "* Przy rozdziale widać język. Ikona tłumaczenia przy PL oznacza polskie dymki, sam kod PL oznacza polskie wydanie. Zegar oznacza oczekiwanie.\n* Własna bramka InyfiTV obsługuje MCP z czytnika w sieci prywatnej. Tryb wymaga zgodnej bramki i płatnego API. Dotychczasowe połączenia z Synology i kolejka w czacie nadal działają."
+    },
     {
       "versionCode": 1122,
       "versionName": "2.0.84",
