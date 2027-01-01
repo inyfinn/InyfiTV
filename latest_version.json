@@ -2,20 +2,25 @@
   "channels": [
     {
       "name": "release",
-      "latestVersionName": "v2.0.79",
-      "latestVersionCode": 1117,
+      "latestVersionName": "v2.0.80",
+      "latestVersionCode": 1118,
       "minAPI": 24,
-      "url": "https://github.com/inyfinn/InyfiTV/releases/download/v2.0.79/InyfiTV.apk"
+      "url": "https://github.com/inyfinn/InyfiTV/releases/download/v2.0.80/InyfiTV.apk"
     },
     {
       "name": "beta",
-      "latestVersionName": "v2.0.79",
-      "latestVersionCode": 1117,
+      "latestVersionName": "v2.0.80",
+      "latestVersionCode": 1118,
       "minAPI": 24,
-      "url": "https://github.com/inyfinn/InyfiTV/releases/download/v2.0.79/InyfiTV.apk"
+      "url": "https://github.com/inyfinn/InyfiTV/releases/download/v2.0.80/InyfiTV.apk"
     }
   ],
   "changelog": [
+    {
+      "versionCode": 1118,
+      "versionName": "2.0.80",
+      "changes": "* Nowa manga z katalogu. Po połączeniu GPT wybierz rozdział i dotknij „Przetłumacz na polski”. Seria trafi do biblioteki, a na Synology zostanie zlecony tylko ten rozdział.\n* W czytniku wybierz „Tłumacz”. „Czytaj PL” otwiera już gotową polską kopię. PL* oznacza polskie napisy na planszy.\n* Na urządzeniu możesz przetłumaczyć cały rozdział od pierwszej planszy. Robocze napisy pojawiają się na dole ekranu.\n* Czytnik dopasowuje tło do wykrytych owalnych dymków. Po powrocie do oryginału usuwa też maski powiększonych napisów."
+    },
     {
       "versionCode": 1117,
       "versionName": "2.0.79",
