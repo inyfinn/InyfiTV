@@ -2,20 +2,25 @@
   "channels": [
     {
       "name": "release",
-      "latestVersionName": "v2.0.92",
-      "latestVersionCode": 1130,
+      "latestVersionName": "v2.0.93",
+      "latestVersionCode": 1131,
       "minAPI": 24,
-      "url": "https://github.com/inyfinn/InyfiTV/releases/download/v2.0.92/InyfiTV.apk"
+      "url": "https://github.com/inyfinn/InyfiTV/releases/download/v2.0.93/InyfiTV.apk"
     },
     {
       "name": "beta",
-      "latestVersionName": "v2.0.92",
-      "latestVersionCode": 1130,
+      "latestVersionName": "v2.0.93",
+      "latestVersionCode": 1131,
       "minAPI": 24,
-      "url": "https://github.com/inyfinn/InyfiTV/releases/download/v2.0.92/InyfiTV.apk"
+      "url": "https://github.com/inyfinn/InyfiTV/releases/download/v2.0.93/InyfiTV.apk"
     }
   ],
   "changelog": [
+    {
+      "versionCode": 1131,
+      "versionName": "2.0.93",
+      "changes": "* Ustawienia → Integracje prowadzą od czystej instalacji do wybranego sposobu tłumaczenia. Wystarczy APK.\n* ChatGPT lub Claude bez serwera. Skopiuj dialogi, wklej je do rozmowy i wróć z odpowiedzią. Czytnik sprawdza zgodność partii i rozmieszcza tłumaczenie na planszach.\n* Automatyczne tłumaczenie mangi na polski przez własny klucz OpenAI lub Anthropic. Aplikacja pobiera listę modeli. API jest rozliczane oddzielnie. Przed wysłaniem tekstu wymagana jest zgoda.\n* Kopia ustawień czytnika na Synology WebDAV, Nextcloud lub innym zgodnym WebDAV. Przywracanie z podglądem.\n* Opcjonalna instalacja prywatnej biblioteki i bramki MCP na Synology lub Linuksie. Aplikacja przygotowuje polecenie instalacyjne. Administrator zatwierdza je na serwerze i konfiguruje HTTPS.\n* Dodawanie wtyczki MCP w przeglądarce z autoryzacją na własnej domenie. Dostępność zależy od planu i uprawnień konta. W tym trybie trzeba poprosić czat o obsługę kolejki."
+    },
     {
       "versionCode": 1130,
       "versionName": "2.0.92",

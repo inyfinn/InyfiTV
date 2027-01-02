@@ -6,6 +6,29 @@ InyfiTV to przeglądarka na telefon, tablet i Android TV. Czytaj mangę, ogląda
 
 ![Ekran startowy InyfiTV](docs/start.png)
 
+## Pierwsze uruchomienie
+
+Zainstaluj tylko APK i otwórz **Ustawienia → Integracje**. Wybierz potrzebne usługi w dowolnej kolejności. Uruchomienie aplikacji nie wymaga konta u wydawcy.
+
+| Chcę | Wybieram | Co będzie potrzebne |
+| --- | --- | --- |
+| Tłumaczyć lokalnie | Tłumacz na urządzeniu | Pakiet językowy |
+| Skorzystać z konta na stronie ChatGPT lub Claude | Wybierz rozmowę | Kopiowanie dialogów i odpowiedzi |
+| Tłumaczyć rozdział automatycznie | Połącz API | Własny klucz i rozliczenia u dostawcy API |
+| Zachować ustawienia czytania | Synology, Nextcloud lub WebDAV | Folder HTTPS z prawem zapisu |
+| Korzystać z własnego serwera biblioteki | Synology → Uruchom nową bibliotekę | Synology lub Linux z Docker Compose v2 |
+| Dodać narzędzia do czatu | Uruchom własną bramkę | Własna domena z publicznym HTTPS, Docker i możliwość dodania wtyczki MCP w czacie |
+
+**Bez serwera** wybierz ChatGPT lub Claude. Otwórz stronę i zaloguj się u dostawcy. Wróć do InyfiTV, wybierz rozmowę i wypróbuj jedno zdanie. Wklej skopiowany tekst do rozmowy, a całą odpowiedź do czytnika. W rozdziale aplikacja połączy dialogi w partie i sprawdzi, czy odpowiedź pasuje do danej partii. Używaj materiałów, które możesz przesłać wybranemu dostawcy.
+
+**Przez API** podaj klucz w oknie Androida. Wybierz model i przed wysłaniem przykładu sprawdź stawki. Lista modeli potwierdza dostęp do konta API. Udane tłumaczenie potwierdza, że model obsługuje potrzebny format. Klucz jest przechowywany na czas sesji aplikacji. Koszty zależą od modelu i ilości tekstu.
+
+**Kopia w chmurze** obejmuje wybrane preferencje czytania. Rozdziały, historia, konta i adresy usług są poza tą kopią. Zapis wymaga potwierdzenia. Żeby otworzyć pliki, użyj „Folder z mangami”, jeśli dostawca udostępnia foldery Androidowi. Pełna biblioteka InyfiTV działa jako osobna usługa.
+
+**Bramka MCP** obsługuje jednego właściciela. Użytkownik kopiuje adres wtyczki w InyfiTV, dodaje ją w ChatGPT lub Claude i potwierdza dostęp na swojej domenie. Do rozmowy trafiają tylko zlecenia przekazane przez właściciela do tej kolejki. Po restarcie bramki potrzebna jest ponowna autoryzacja. Zgoda trwa maksymalnie siedem dni. Nie wpisuj klucza telefonu ani kodu właściciela do rozmowy.
+
+Istniejącą instalację można aktualizować bez odinstalowywania. Nie wylogowuj się ze swojej biblioteki na potrzeby testu nowego użytkownika. Do takiego testu użyj osobnego profilu systemu.
+
 ## Najważniejsze funkcje
 
 - Czytnik mangi z lokalną biblioteką, zapamiętywaniem postępów i tłumaczeniem na urządzeniu po pobraniu pakietów językowych.
