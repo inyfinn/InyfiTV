@@ -2,20 +2,25 @@
   "channels": [
     {
       "name": "release",
-      "latestVersionName": "v2.0.91",
-      "latestVersionCode": 1129,
+      "latestVersionName": "v2.0.92",
+      "latestVersionCode": 1130,
       "minAPI": 24,
-      "url": "https://github.com/inyfinn/InyfiTV/releases/download/v2.0.91/InyfiTV.apk"
+      "url": "https://github.com/inyfinn/InyfiTV/releases/download/v2.0.92/InyfiTV.apk"
     },
     {
       "name": "beta",
-      "latestVersionName": "v2.0.91",
-      "latestVersionCode": 1129,
+      "latestVersionName": "v2.0.92",
+      "latestVersionCode": 1130,
       "minAPI": 24,
-      "url": "https://github.com/inyfinn/InyfiTV/releases/download/v2.0.91/InyfiTV.apk"
+      "url": "https://github.com/inyfinn/InyfiTV/releases/download/v2.0.92/InyfiTV.apk"
     }
   ],
   "changelog": [
+    {
+      "versionCode": 1130,
+      "versionName": "2.0.92",
+      "changes": "* Przyciemnienie działa przy minimalnej jasności telefonu. Podniesienie jasności wyłącza filtr. Suwak obniża jasność okna, a przycisk 0% zeruje filtr bez zmiany korekty kolorów.\n* Automatyczne nasycenie dodaje 20% przy 50% przyciemnienia. Poprawiono rozpoznawanie jasnego tła z szumem JPEG.\n* ChatGPT, Claude i Synology mają osobne ustawienia. Możesz sprawdzić dostęp do serwera przed logowaniem.\n* Na sparowany telewizor możesz przesłać wybrane ustawienia czytnika i adresy usług. Profil można też zapisać na własnym serwerze.\n* Rozszerzono tłumaczenia nawigacji i czytnika. Część interfejsu nadal jest po polsku lub angielsku."
+    },
     {
       "versionCode": 1129,
       "versionName": "2.0.91",
