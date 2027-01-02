@@ -2,20 +2,25 @@
   "channels": [
     {
       "name": "release",
-      "latestVersionName": "v2.0.86",
-      "latestVersionCode": 1124,
+      "latestVersionName": "v2.0.87",
+      "latestVersionCode": 1125,
       "minAPI": 24,
-      "url": "https://github.com/inyfinn/InyfiTV/releases/download/v2.0.86/InyfiTV.apk"
+      "url": "https://github.com/inyfinn/InyfiTV/releases/download/v2.0.87/InyfiTV.apk"
     },
     {
       "name": "beta",
-      "latestVersionName": "v2.0.86",
-      "latestVersionCode": 1124,
+      "latestVersionName": "v2.0.87",
+      "latestVersionCode": 1125,
       "minAPI": 24,
-      "url": "https://github.com/inyfinn/InyfiTV/releases/download/v2.0.86/InyfiTV.apk"
+      "url": "https://github.com/inyfinn/InyfiTV/releases/download/v2.0.87/InyfiTV.apk"
     }
   ],
   "changelog": [
+    {
+      "versionCode": 1125,
+      "versionName": "2.0.87",
+      "changes": "* Na telewizorze górny pasek mieści skróty z podpisem po zaznaczeniu, przełącznik WWW / Anime / Manga i pole wyszukiwania. Wyraźniejsze zaznaczenie pilotem.\n* Miniatury bez okładek mają inicjały w ozdobnej ramce z kwiatami wiśni. Działają też bez sieci.\n* Jedno wyszukiwanie łączy wydania na urządzeniu z wynikami online. Historia, skróty do poprzedniej i kolejnej części, dodawanie linków do biblioteki.\n* Rozdziały Mgeko i bezpłatne rozdziały Kuaikan w czytniku. W menu telefonu znajdziesz tryb czytania, dodawanie do biblioteki i Tłumacza Google. Przytrzymaj adres, by skopiować lub wyczyścić pole."
+    },
     {
       "versionCode": 1124,
       "versionName": "2.0.86",
