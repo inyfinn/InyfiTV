@@ -2,20 +2,25 @@
   "channels": [
     {
       "name": "release",
-      "latestVersionName": "v2.0.90",
-      "latestVersionCode": 1128,
+      "latestVersionName": "v2.0.91",
+      "latestVersionCode": 1129,
       "minAPI": 24,
-      "url": "https://github.com/inyfinn/InyfiTV/releases/download/v2.0.90/InyfiTV.apk"
+      "url": "https://github.com/inyfinn/InyfiTV/releases/download/v2.0.91/InyfiTV.apk"
     },
     {
       "name": "beta",
-      "latestVersionName": "v2.0.90",
-      "latestVersionCode": 1128,
+      "latestVersionName": "v2.0.91",
+      "latestVersionCode": 1129,
       "minAPI": 24,
-      "url": "https://github.com/inyfinn/InyfiTV/releases/download/v2.0.90/InyfiTV.apk"
+      "url": "https://github.com/inyfinn/InyfiTV/releases/download/v2.0.91/InyfiTV.apk"
     }
   ],
   "changelog": [
+    {
+      "versionCode": 1129,
+      "versionName": "2.0.91",
+      "changes": "* Przyciemnienie działa z automatycznym nasyceniem. Przy 50% automat daje +20%. Ręczna korekta mnoży efekt, a panel pokazuje wynik łączny.\n* Panel pod księżycem zajmuje najwyżej 30% wysokości okna. Możesz przewijać plansze bez zamykania ustawień.\n* Ciemne tło lepiej rozpoznaje lekko zaszumioną biel oraz odstępy po bokach dymków przeciętych granicą plansz. Wygładzenie działa na masce tła."
+    },
     {
       "versionCode": 1128,
       "versionName": "2.0.90",
