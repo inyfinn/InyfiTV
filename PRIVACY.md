@@ -1,6 +1,6 @@
 ### Privacy policy ###
 
-**Last updated:** November 20, 2026
+**Last updated:** January 2, 2027
 
 This policy describes how **InyfiTV** (“the application”) handles information. The application is a private build of open-source software; its license is in `LICENSE.md`. The source code is kept in a private repository, releases are published at https://github.com/inyfinn/InyfiTV.
 
@@ -8,7 +8,15 @@ This policy describes how **InyfiTV** (“the application”) handles informatio
 
 #### Information the application collects ####
 
-The application **does not collect personal data**, has **no accounts** and **does not transmit analytics, crash reports or usage data** from your device to its author or to third-party analytics services.
+InyfiTV does not require an account with the app publisher. The following features involve personal information or external services.
+
+#### Reader, paired devices and optional services ####
+
+- Local chapters, reading progress, search history and preferences are stored on your device. Online searches and remote chapter requests send the requested query or URL to the selected sources. Local recognition and translation may require downloads of language resources.
+- Connecting a library sends the address check, then the credentials you enter, to the HTTPS server you choose. The app keeps the server and its device grant locally. Reader links can grant access to your library. Keep them private. Sign out while connected to revoke the device. If a device is lost, revoke its access on your server.
+- Enabling a reader profile for a paired TV shares reading preferences and service addresses. Saving a backup sends those fields to the connected library. The reader profile excludes sign-in secrets, bridge keys and display brightness. Review addresses before connecting. Password synchronization for browser sites is a separate choice.
+- If you connect a personal translation gateway, the app sends recognized text, nearby lines, language and title context to that gateway when you request translation. Its operator and selected model provider process the content according to their terms. A separate server integration may process complete uploaded chapters or images. Check the operator, costs and retention policy before using it. The optional connection test sends a sample text. The personal gateway credential remains in the current page session.
+- The app can copy the chosen connector address to the device clipboard on request. Check that you trust the destination before approving a connection. Deleting the app does not remove copies stored on your server, on paired devices or with service providers.
 
 #### Websites you visit ####
 

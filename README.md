@@ -1,13 +1,17 @@
 # InyfiTV
 
-InyfiTV to przeglądarka internetowa na Android TV, stworzona z myślą o wygodnym oglądaniu filmów i seriali oraz obsłudze za pomocą pilota.
+InyfiTV to przeglądarka na telefon, tablet i Android TV. Czytaj mangę, oglądaj anime i wracaj do miejsca, w którym skończyłeś. Aplikację obsłużysz dotykiem albo pilotem.
 
-**[Pobierz InyfiTV 2.0.67 (APK)](https://github.com/inyfinn/InyfiTV/releases/download/v2.0.67/InyfiTV.apk)** · [Wszystkie wydania](https://github.com/inyfinn/InyfiTV/releases)
+**[Pobierz InyfiTV.apk na Androida](https://github.com/inyfinn/InyfiTV/releases/latest/download/InyfiTV.apk)** · [Wszystkie wydania](https://github.com/inyfinn/InyfiTV/releases)
 
 ![Ekran startowy InyfiTV](docs/start.png)
 
 ## Najważniejsze funkcje
 
+- Czytnik mangi z lokalną biblioteką, zapamiętywaniem postępów i tłumaczeniem na urządzeniu po pobraniu pakietów językowych.
+- Nocne czytanie z regulacją tła oraz nasycenia. Rozjaśnienie telefonu wyłącza filtr. Przycisk 0% usuwa zapamiętane przyciemnienie.
+- Osobne ustawienia dla ChatGPT, Claude i Synology. Podłączenie usług jest opcjonalne i wymaga własnego dostępu. Wywołania API mogą być płatne.
+- Synchronizacja wybranych ustawień czytnika ze sparowanym telewizorem po zatwierdzeniu oraz opcjonalna kopia na własnym serwerze.
 - Ciemny interfejs dostosowany do ekranów telewizorów.
 - Start jak w serwisie VOD: odcinek, który oglądasz, z minutą, w której skończyłeś, i kolejka seriali ze wszystkich stron.
 - Szukanie anime naraz na shinden.pl, ogladajanime.pl i naszeanime.pl: wyniki z oznaczeniem źródła, sezonem i częścią.
@@ -71,17 +75,13 @@ Filmy ze stron otwierają się we własnym odtwarzaczu InyfiTV, z przyciskami po
 
 ![Odtwarzacz InyfiTV](docs/odtwarzacz.png)
 
-## Instalacja
+## Instalacja i aktualizacja
 
-InyfiTV jest dostępne jako plik APK instalowany poza sklepem Google Play.
+1. [Pobierz InyfiTV.apk](https://github.com/inyfinn/InyfiTV/releases/latest/download/InyfiTV.apk) na telefon, tablet lub telewizor z Androidem.
+2. Otwórz plik i potwierdź instalację. Jeśli aktualizujesz InyfiTV, zachowaj dotychczasową aplikację i jej dane.
+3. Kolejne wersje znajdziesz w menu **Ustawienia → Informacje → Aktualizacje → Sprawdź aktualizacje**.
 
-1. Przejdź do sekcji [Releases](https://github.com/inyfinn/InyfiTV/releases).
-2. Pobierz plik `InyfiTV.apk` z najnowszego wydania.
-3. Przenieś plik na urządzenie z Android TV.
-4. Zezwól na instalowanie aplikacji z danego źródła.
-5. Zainstaluj i uruchom InyfiTV.
-
-Kolejne aktualizacje aplikacja pobiera samodzielnie i prosi o potwierdzenie instalacji.
+Wystarczy jedno APK. Jeśli masz już działającą bibliotekę na serwerze, połącz się z nią w Integracjach. Instalacja serwera dotyczy tylko osób, które chcą uruchomić własną usługę od zera.
 
 ## W przygotowaniu
 
