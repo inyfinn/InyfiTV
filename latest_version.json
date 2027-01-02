@@ -2,20 +2,25 @@
   "channels": [
     {
       "name": "release",
-      "latestVersionName": "v2.0.85",
-      "latestVersionCode": 1123,
+      "latestVersionName": "v2.0.86",
+      "latestVersionCode": 1124,
       "minAPI": 24,
-      "url": "https://github.com/inyfinn/InyfiTV/releases/download/v2.0.85/InyfiTV.apk"
+      "url": "https://github.com/inyfinn/InyfiTV/releases/download/v2.0.86/InyfiTV.apk"
     },
     {
       "name": "beta",
-      "latestVersionName": "v2.0.85",
-      "latestVersionCode": 1123,
+      "latestVersionName": "v2.0.86",
+      "latestVersionCode": 1124,
       "minAPI": 24,
-      "url": "https://github.com/inyfinn/InyfiTV/releases/download/v2.0.85/InyfiTV.apk"
+      "url": "https://github.com/inyfinn/InyfiTV/releases/download/v2.0.86/InyfiTV.apk"
     }
   ],
   "changelog": [
+    {
+      "versionCode": 1124,
+      "versionName": "2.0.86",
+      "changes": "* Wspólne pole WWW, anime i mangi. Przełączanie zachowuje tekst. Przycisk Google otwiera dodatkowe wyniki w nowej karcie.\n* Wyszukiwanie podczas pisania obejmuje indeks wydań z 35 serwisów. Po zatwierdzeniu tytułu sprawdzane są też katalogi online. Skróty do stron są osobno.\n* Okładki przy wydaniach z indeksu, więcej alternatywnych nazw, lepsze podpowiedzi i ponawianie ładowania miniatur."
+    },
     {
       "versionCode": 1123,
       "versionName": "2.0.85",
