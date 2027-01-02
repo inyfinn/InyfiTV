@@ -2,20 +2,25 @@
   "channels": [
     {
       "name": "release",
-      "latestVersionName": "v2.0.87",
-      "latestVersionCode": 1125,
+      "latestVersionName": "v2.0.88",
+      "latestVersionCode": 1126,
       "minAPI": 24,
-      "url": "https://github.com/inyfinn/InyfiTV/releases/download/v2.0.87/InyfiTV.apk"
+      "url": "https://github.com/inyfinn/InyfiTV/releases/download/v2.0.88/InyfiTV.apk"
     },
     {
       "name": "beta",
-      "latestVersionName": "v2.0.87",
-      "latestVersionCode": 1125,
+      "latestVersionName": "v2.0.88",
+      "latestVersionCode": 1126,
       "minAPI": 24,
-      "url": "https://github.com/inyfinn/InyfiTV/releases/download/v2.0.87/InyfiTV.apk"
+      "url": "https://github.com/inyfinn/InyfiTV/releases/download/v2.0.88/InyfiTV.apk"
     }
   ],
   "changelog": [
+    {
+      "versionCode": 1126,
+      "versionName": "2.0.88",
+      "changes": "* Telefon ma jeden przełącznik WWW / Anime / Manga u dołu i więcej miejsca na wpisywanie tytułu u góry.\n* W czytniku wybierz „Tłumacz na urządzeniu”, aby rozpocząć. Przy tłumaczeniu przez serwer potwierdź zapis rozdziału w bibliotece.\n* Drugi przebieg OCR pomaga rozpoznać podpisy i dialogi. Przytrzymaj przycisk języka, aby sprawdzić rozpoznanie. W opcjach czytnika możesz ponownie przetłumaczyć rozdział.\n* Wydania mieszane mogą wymagać pobrania dodatkowego pakietu językowego. Obsługa tłumaczenia bezpłatnych rozdziałów Kuaikan przez zaktualizowany serwer Synology."
+    },
     {
       "versionCode": 1125,
       "versionName": "2.0.87",
