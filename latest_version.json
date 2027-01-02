@@ -2,20 +2,25 @@
   "channels": [
     {
       "name": "release",
-      "latestVersionName": "v2.0.88",
-      "latestVersionCode": 1126,
+      "latestVersionName": "v2.0.90",
+      "latestVersionCode": 1128,
       "minAPI": 24,
-      "url": "https://github.com/inyfinn/InyfiTV/releases/download/v2.0.88/InyfiTV.apk"
+      "url": "https://github.com/inyfinn/InyfiTV/releases/download/v2.0.90/InyfiTV.apk"
     },
     {
       "name": "beta",
-      "latestVersionName": "v2.0.88",
-      "latestVersionCode": 1126,
+      "latestVersionName": "v2.0.90",
+      "latestVersionCode": 1128,
       "minAPI": 24,
-      "url": "https://github.com/inyfinn/InyfiTV/releases/download/v2.0.88/InyfiTV.apk"
+      "url": "https://github.com/inyfinn/InyfiTV/releases/download/v2.0.90/InyfiTV.apk"
     }
   ],
   "changelog": [
+    {
+      "versionCode": 1128,
+      "versionName": "2.0.90",
+      "changes": "* Boczny suwak jest przy prawej krawędzi. Chwyć go albo dotknij do 35 px na lewo od uchwytu. Dymek z numerem planszy nie przesuwa rozdziału.\n* Pod ikoną księżyca wybierz tryb mieszania. Automat wzmacnia kolory, korektę ustawisz od −50% do +50%.\n* W ustawieniach czytania znajdziesz od razu czas, skok oraz opcję „Pomijaj puste odstępy”. Stuknięcie i automat rozpoznają białe oraz czarne odstępy. Gradient pozostaje częścią kadru. Krótszy ruch trwa proporcjonalnie mniej.\n* „Ciemne tło mangi” możesz włączyć też przy dodawaniu do biblioteki. Działa również na planszach po polsku.\n* Pod ikoną księżyca włącz „Ciemne tło mangi” i suwakiem dobierz odcień odstępów między kadrami. Tryb działa lokalnie.\n* Kliknij „Wybierz serię” przy strzałce. W bibliotece zobaczysz miniatury, nazwy i zapisaną planszę. Strzałkami zmienisz serię na głównej karcie.\n* Rozdziały otwierają się przy miejscu czytania. Przeczytane są czarno-białe. Krótki podgląd innego rozdziału nie zmienia miejsca. W czytniku możesz też wybrać „Tu kończę”.\n* Czas wolnego ruchu od 7 do 25 sekund ustawisz suwakiem lub wpiszesz ręcznie. Poprawiliśmy płynność ruchu.\n* Kolejność powiązanych serii i poprawki tłumaczenia dialogów na polski."
+    },
     {
       "versionCode": 1126,
       "versionName": "2.0.88",
